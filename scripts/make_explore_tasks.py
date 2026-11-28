@@ -8,7 +8,9 @@ import json
 import os
 import sys
 
+# Fields emptied in the copy: hidden test names and dataset hints.
 EMPTIED = {"fail_to_pass": [], "pass_to_pass": [], "hints_text": ""}
+# Reference answers that must never appear in a task file.
 FORBIDDEN_KEYS = ("patch", "test_patch", "gold_files", "gold_patch")
 
 
@@ -23,6 +25,7 @@ def main():
     if os.path.exists(args.tasks_out):
         sys.exit("STOP: output file already exists")
 
+    # Read all tasks. Stop if any of them carries a reference answer.
     rows = [json.loads(line) for line in open(args.tasks_in, encoding="utf-8") if line.strip()]
     if not rows:
         sys.exit("STOP: input has no tasks")
@@ -31,6 +34,7 @@ def main():
         if bad:
             sys.exit(f"STOP: {r.get('instance_id')} has reference fields {bad}")
 
+    # Make the clean copy and check that the removed text is not left in other fields.
     clean, mentions = [], 0
     for r in rows:
         hidden = [str(t) for t in (r.get("fail_to_pass") or []) + (r.get("pass_to_pass") or [])]
@@ -41,6 +45,7 @@ def main():
         leaked = [t for t in hidden if t and t in others] + ([hints[:40]] if hints and hints in others else [])
         if leaked:
             sys.exit(f"STOP: {r.get('instance_id')} still contains removed text in other fields")
+        # Count tasks whose issue text itself names a hidden test. That text belongs to the issue and stays.
         issue = " ".join(str(c.get(k) or "") for k in ("issue_text", "issue_title", "issue_body", "issue_comments"))
         if any(t and t in issue for t in hidden):
             mentions += 1
@@ -51,6 +56,7 @@ def main():
         for c in clean:
             f.write(json.dumps(c) + "\n")
 
+    # Read the written file back and confirm that every task is there and emptied.
     check = [json.loads(line) for line in open(args.tasks_out, encoding="utf-8") if line.strip()]
     assert [r["instance_id"] for r in check] == [r["instance_id"] for r in rows]
     assert all(r[k] == v for r in check for k, v in EMPTIED.items())

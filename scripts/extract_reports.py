@@ -13,7 +13,9 @@ import os
 import re
 import sys
 
+# Required report headings, in this order.
 HEADINGS = ["Bug", "Relevant files", "Possible cause", "Estimated difficulty", "Uncertainties"]
+# Allowed values for Estimated difficulty.
 DIFFICULTY = {"easy", "medium", "hard"}
 
 
@@ -32,6 +34,7 @@ def parse(text):
 
 
 def clean_path(p):
+    """Remove quotes, backticks and a leading ./ from a listed path."""
     p = p.strip().strip("`'\"").strip()
     return p[2:] if p.startswith("./") else p
 
@@ -54,6 +57,7 @@ def main():
     if os.path.exists(args.out):
         sys.exit("STOP: output file already exists")
 
+    # Load the task list and the run rows. Stop on duplicate or unexpected task IDs.
     tasks = [json.loads(l) for l in open(args.tasks, encoding="utf-8") if l.strip()]
     task_ids = [t["instance_id"] for t in tasks]
     if len(set(task_ids)) != len(task_ids):
@@ -73,6 +77,7 @@ def main():
     for t in tasks:
         iid = t["instance_id"]
         r = rows.get(iid)
+        # One record per task. Fields start empty and are filled in below.
         rec = {"instance_id": iid, "valid": False, "reason": None, "report": None, "words": None,
                "difficulty": None, "files_listed": [], "files_valid": [], "repo_changed": None,
                "status": None, "elapsed_sec": None, "input_tokens": None, "output_tokens": None,
@@ -85,10 +90,12 @@ def main():
         rec.update(status=r.get("status"), elapsed_sec=r.get("elapsed_sec"),
                    input_tokens=u.get("input_tokens"), output_tokens=u.get("output_tokens"),
                    agent_steps=u.get("agent_steps"))
+        # The run row says whether the workspace changed. If the fields are missing, it stays unknown.
         diff_text, changed = r.get("predicted_diff"), r.get("changed_files")
         if isinstance(diff_text, str) and isinstance(changed, list):
             rec["repo_changed"] = bool(diff_text or changed)
 
+        # The report is the final output the agent submitted, saved in the trajectory file.
         traj_path = os.path.join(args.run_dir, iid, "repair.traj.json")
         info = {}
         if os.path.exists(traj_path):
@@ -96,6 +103,7 @@ def main():
         text = (info.get("submission") or "").strip()
         rec["report"] = text or None
 
+        # Checks in order. The first one that fails gives the reason.
         if r.get("status") != "ok":
             rec["reason"] = f"run status {r.get('status')}"
         elif rec["repo_changed"] is None:
@@ -130,6 +138,7 @@ def main():
                     rec["valid"] = True
         out.append(rec)
 
+    # Write every record, valid or not, then print a short summary.
     with open(args.out, "w", encoding="utf-8") as f:
         for rec in out:
             f.write(json.dumps(rec) + "\n")

@@ -19,16 +19,21 @@ from collections import Counter
 
 from openai import OpenAI
 
+# Sandbox image used for every run.
 IMAGE = "loc2repair-sandbox:latest"
+# Beep pattern after each finished task: 3 beeps, a pause, 3 beeps.
 TASK_DONE = [(300, 150), (300, 150), (300, 900), (300, 150), (300, 150), (300, 0)]
+# Beep pattern when the run is stopped: 5 short beeps.
 STOPPED = [(150, 100)] * 5
 
 
 def now():
+    """Current time as HH:MM:SS for log lines."""
     return time.strftime("%H:%M:%S")
 
 
 def beep(pattern):
+    """Play a beep pattern through Windows. Does nothing if PowerShell is not available."""
     cmd = "; ".join(f"[console]::beep(1000,{d}); Start-Sleep -m {g}" for d, g in pattern)
     try:
         subprocess.run(["powershell.exe", "-NoProfile", "-Command", cmd], capture_output=True)
@@ -37,18 +42,21 @@ def beep(pattern):
 
 
 def sandbox_containers():
+    """IDs of all running sandbox containers."""
     r = subprocess.run(["docker", "ps", "-q", "--filter", f"ancestor={IMAGE}"],
                        capture_output=True, text=True, check=True)
     return r.stdout.split()
 
 
 def mount_sources(cid):
+    """Host folders mounted into a container."""
     r = subprocess.run(["docker", "inspect", cid, "--format", "{{range .Mounts}}{{.Source}}\n{{end}}"],
                        capture_output=True, text=True, check=True)
     return [s for s in r.stdout.splitlines() if s]
 
 
 def in_run_dir(src, run_dir):
+    """True if the path is the run folder itself or a folder inside it."""
     src = os.path.normpath(src)
     return src == run_dir or src.startswith(run_dir + os.sep)
 
@@ -78,10 +86,12 @@ def load(path, strict=False):
 
 
 def steps(row):
+    """Agent steps recorded in a run row, or None if missing."""
     return (row.get("repair_usage") or {}).get("agent_steps")
 
 
 def report(rows, total):
+    """Print one progress line: counts, median seconds per step and total hours."""
     c = Counter(r.get("status") for r in rows)
     sps = [r["elapsed_sec"] / steps(r) for r in rows if steps(r)]
     med = f"{statistics.median(sps):.1f}s/step" if sps else "n/a"
@@ -127,6 +137,7 @@ def main():
     total = len(expected)
     out = os.path.abspath(args.out)
     run_dir = os.path.normpath(os.path.dirname(out))
+    # Fresh runs only: refuse existing output, a non-empty run folder or a running sandbox.
     if os.path.exists(out) and os.path.getsize(out) > 0:
         sys.exit("STOP: output file already has data. Fresh runs only, resume is not supported.")
     if os.path.isdir(run_dir) and os.listdir(run_dir):
@@ -134,13 +145,16 @@ def main():
     if sandbox_containers():
         sys.exit("STOP: a sandbox container is already running. Nothing started.")
 
+    # Client for the server check: one model-list request, no text generation.
     client = OpenAI(base_url=os.environ["REPAIR_BASE_URL"], api_key=os.environ["REPAIR_API_KEY"],
                     timeout=15, max_retries=0)
+    # Start the run in its own process group, so it can be stopped as a whole.
     proc = subprocess.Popen(cmd, start_new_session=True)
     print(f"[{now()}] started, run folder {run_dir}, {total} tasks", flush=True)
     seen, fails, last_check, reason, tracked = 0, 0, 0.0, None, set()
     warn_after = time.time() + 300
     try:
+        # Every 5 s: note new containers, read new rows, and check the server once a minute.
         while proc.poll() is None:
             time.sleep(5)
             for cid, src in run_containers(run_dir).items():
@@ -177,6 +191,7 @@ def main():
     except Exception as ex:
         reason = f"watchdog error ({type(ex).__name__}: {ex})"
 
+    # Normal end: check the final rows before reporting success.
     if reason is None:
         problems = final_check(out, expected)
         try:
@@ -191,6 +206,7 @@ def main():
               f"{total} complete rows, IDs match the task list, all have agent steps.", flush=True)
         sys.exit(proc.returncode)
 
+    # Stopped: end the run, then stop only this run's containers. All files are kept.
     print(f"[{now()}] STOPPED: {reason}", flush=True)
     try:
         os.killpg(proc.pid, signal.SIGTERM)
