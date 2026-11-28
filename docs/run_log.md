@@ -77,3 +77,9 @@ Results and oracle bounds: docs/pilot_results.md (made by scripts/pilot_results.
 - 5 steps, 21.6 s, 17,742 input and 1,336 output tokens. Workspace unchanged. No dataset hints and no test names in the prompt.
 - Report extracted from the trajectory: all five sections, difficulty easy, both listed files exist. 118 words, so it failed the first 150-word minimum. The minimum was dropped (D13), and the same report is valid with the updated checker.
 - Issue: commands placed after the watchdog in the same block did not run, because a child process read the rest of the script from stdin. Fixed by giving commands stdin from /dev/null.
+
+## 2026-11-28: first real Laya call (pilot task)
+
+- Smoke-test report (django__django-11532, 118 words) sent with the D13 question and criteria through src/stage_routing/laya_client.py.
+- 1 attempt, no error, choice gemma-4, probabilities 0.5092 / 0.4908, confidence 0.0002, input_tokens 321, state_tokens 244, nothing dropped or truncated, 0.053 s.
+- About 2.1 tokens per word and 77 tokens for the question, so about 200 words fit. Prompt target lowered to 120 to 200 words (D13).
