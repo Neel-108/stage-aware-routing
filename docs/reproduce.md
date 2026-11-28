@@ -227,3 +227,62 @@ Runs that timed out are not scored and count as unresolved (decision D8).
 cd ~/nir/stage-aware-routing
 python3 scripts/pilot_results.py     # writes docs/pilot_results.md
 ```
+
+## 5. Main experiment (in progress)
+
+Same environment and safety settings as sections 1 to 4. New in the main experiment: a pre-run gate (D11), a run watchdog (D12) and exploration (D13).
+
+### 5a. Task selection (committed as docs/main_tasks.json)
+
+```bash
+python3 scripts/select_pilot.py --seed 2027 --n 50 \
+  --revision 78f471bf655a3137b2e8a75af1501690ec009ec3 \
+  --exclude docs/pilot_tasks.json --out /tmp/main_check.json
+cmp /tmp/main_check.json docs/main_tasks.json && echo "IDENTICAL"
+```
+
+### 5b. Export and prepare
+
+Same block as section 2, with data/main/exported_swebench_verified and data/main/protocol, the indices read from docs/main_tasks.json, and this check:
+
+```bash
+python3 scripts/check_pilot_export.py --tasks docs/main_tasks.json \
+  --manifest $HOME/nir/stage-aware-routing/data/main/exported_swebench_verified/manifest.jsonl
+```
+
+### 5c. Repair runs (one model per run, new folder each time)
+
+Before each run, the gate (D11) sends 3 short probes to the model and stops the run if any reply takes more than 10 s or is wrong. The run itself goes through the watchdog:
+
+```bash
+RUN="$HOME/nir/stage-aware-routing/runs/main/gemma4/baseline_r2"   # or runs/main/qwen38/baseline_r2 with REPAIR_MODEL=qwen3.8
+python3 scripts/supervise_run.py --out "$RUN/baseline.jsonl" --tasks docs/main_tasks.json -- \
+  loc2repair run-baseline \
+  --task-file $HOME/nir/stage-aware-routing/data/main/protocol/tasks/verified_test.jsonl \
+  --dataset-root $HOME/nir/stage-aware-routing/data/main/exported_swebench_verified \
+  --runs-dir "$RUN" --out "$RUN/baseline.jsonl" \
+  --workers 1 --timeout 1800 --resume </dev/null
+```
+
+### 5d. Exploration (D13)
+
+```bash
+python3 scripts/make_explore_tasks.py --tasks-in IN_TASKS.jsonl --tasks-out OUT_TASKS.jsonl
+export REPAIR_MODEL=gemma-4-26B-A4B-it REPAIR_EXPLORE_CONFIG="$(cat configs/explore.yaml)"
+TEMPLATE='cd "{workspace}" && printf "%s" "$REPAIR_EXPLORE_CONFIG" > /tmp/explore.yaml && OPENAI_BASE_URL="${{REPAIR_BASE_URL:-${{OPENAI_BASE_URL:-$LLM_BASE_URL}}}}" OPENAI_API_KEY="${{REPAIR_API_KEY:-${{OPENAI_API_KEY:-$LLM_API_KEY}}}}" mini --exit-immediately -y -c /tmp/explore.yaml -t {q_repair_prompt} -m "$REPAIR_MODEL"'
+python3 scripts/supervise_run.py --out "$RUN/baseline.jsonl" --tasks TASK_LIST.json -- \
+  loc2repair run-baseline --task-file OUT_TASKS.jsonl --dataset-root DATASET_ROOT \
+  --runs-dir "$RUN" --out "$RUN/baseline.jsonl" --workers 1 --timeout 600 \
+  --repair-cmd-template "$TEMPLATE" </dev/null
+python3 scripts/extract_reports.py --run-dir "$RUN" --tasks OUT_TASKS.jsonl --dataset-root DATASET_ROOT --out reports.jsonl
+```
+
+Only the smoke test on 1 pilot task has been run so far (run log, 28 Nov).
+
+### 5e. Tests
+
+```bash
+python -m pytest -q
+```
+
+23 tests on synthetic data. No network or model calls.

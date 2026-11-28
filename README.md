@@ -18,7 +18,10 @@ The first experiments focus on two stages: exploration and repair. An exploratio
 | Part | Status |
 |---|---|
 | Baseline pilot (20 tasks, Qwen and Gemma) | Done, scored locally |
-| Exploration step and Laya selection | Planned |
+| Main repair runs (50 tasks, Qwen and Gemma) | Done, not scored yet |
+| Exploration step (Gemma report) | Implemented, tested on 1 pilot task |
+| Laya selection | Client implemented, tested on 1 pilot task |
+| Routing policies (fixed, random, matched random, one-file rule, Laya) | Implemented, tested on synthetic data |
 | Comparison with baselines | Planned |
 | Ablation: Laya with and without the report | Planned |
 
@@ -51,6 +54,8 @@ All 8 Gemma successes were also solved by Qwen in this pilot. A token-oracle kee
 
 ## Repository layout
     docs/        decisions, run log, reproduce guide, pilot task list and results, literature review
-    scripts/     task selection, export checks, patch inspection, result tables, Laya test
-    tests/       unit tests for the analysis scripts (synthetic data)
+    src/stage_routing/  Laya client and routing policies
+    configs/     exploration prompt (explore.yaml)
+    scripts/     task selection, export checks, run watchdog, exploration task and report tools, result tables, Laya test
+    tests/       unit tests (synthetic data, no network)
     requirements.txt, requirements-lock.txt, .env.example, pytest.ini

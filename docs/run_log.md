@@ -83,3 +83,10 @@ Results and oracle bounds: docs/pilot_results.md (made by scripts/pilot_results.
 - Smoke-test report (django__django-11532, 118 words) sent with the D13 question and criteria through src/stage_routing/laya_client.py.
 - 1 attempt, no error, choice gemma-4, probabilities 0.5092 / 0.4908, confidence 0.0002, input_tokens 321, state_tokens 244, nothing dropped or truncated, 0.053 s.
 - About 2.1 tokens per word and 77 tokens for the question, so about 200 words fit. Prompt target lowered to 120 to 200 words (D13).
+
+## 2026-11-28: wrapper code and tests
+
+- Laya client (src/stage_routing/laya_client.py, commit dd16eb0): fixed D13 question and criteria, reply validation, one shortening on truncation, 3 tries then Qwen fallback, every attempt recorded.
+- Routing policies (src/stage_routing/policies.py, commit 82f4de0): always-Qwen, always-Gemma, random, matched random, one-file rule, Laya; duplicate IDs rejected; fallbacks listed with reasons.
+- Comments added to the exploration, Laya and run scripts. Code checked unchanged by comparing the parsed code before and after.
+- Tests: 23 passed (synthetic data, no network).
