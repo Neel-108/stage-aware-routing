@@ -90,3 +90,10 @@ Results and oracle bounds: docs/pilot_results.md (made by scripts/pilot_results.
 - Routing policies (src/stage_routing/policies.py, commit 82f4de0): always-Qwen, always-Gemma, random, matched random, one-file rule, Laya; duplicate IDs rejected; fallbacks listed with reasons.
 - Comments added to the exploration, Laya and run scripts. Code checked unchanged by comparing the parsed code before and after.
 - Tests: 23 passed (synthetic data, no network).
+
+## 2026-11-30: pipeline for the live demonstration (not run yet)
+
+- src/stage_routing/pipeline.py: one task ran end to end. Sanitized copy, gate (D11), Gemma exploration under the watchdog (600 s), report extraction, Laya decision (Qwen fallback without a valid report), gate for the chosen model, repair under the watchdog (1800 s, same input as the main runs). All steps recorded in summary.json. No real scoring is done.
+- Stops before anything runs unless the sandbox is Docker with the expected image and network. Stops on a watchdog stop, a failed extraction or a report for another task. A repair watchdog stop is recorded and returns a non-zero exit code.
+- Tests: 9 for the pipeline with fake commands, fake gate and fake Laya. 32 passed in total.
+- The real live demonstration waits until D13 is approved and frozen.
