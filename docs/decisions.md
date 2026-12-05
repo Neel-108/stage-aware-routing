@@ -24,7 +24,7 @@ D11 (2026-11-25): Before each main repair run, a gate sends 3 unique short promp
 
 D12 (2026-11-25): A row with zero or missing agent steps is flagged as a suspected infrastructure failure and investigated before scoring. Confirmed infrastructure failures are excluded from model-performance calculations and reported separately. The same rule applies to every model. Runs are supervised (scripts/supervise_run.py): the run stops when the model server is unreachable for 3 checks in a row (one model-list request every 60 s), when a row with 0 steps appears, or on Ctrl+C. At the end, all rows must be complete, match the task list exactly and have agent steps. Limits: a model-list check proves the API is reachable, not that inference works; a row written within the detection delay may still be invalid; automatic container cleanup works only if the container's mount matches the run folder. Normal timeouts with real agent steps stay valid results. Aborted runs are kept and logged.
 
-D13 (2026-11-26, DRAFT, waiting for the scientific advisor's feedback): Laya routing design, fixed before any main result is inspected.
+D13 (2026-11-26, frozen 2026-12-03 after approval by the scientific advisor): Laya routing design, fixed before any main result is inspected.
 
 1. Exploration (Gemma-4)
 - Each of the 50 main tasks explored once with Gemma, in the same sandbox image, under the watchdog (D12). One attempt, no retries, 600 s per task.
@@ -73,3 +73,5 @@ D13 (2026-11-26, DRAFT, waiting for the scientific advisor's feedback): Laya rou
 8. End-to-end demonstration: The full pipeline (explore, decide, run the chosen repair model) runs live on 1 to 2 tasks, to show the working system. These runs are separate from the 50-task evaluation.
 
 9. Limitation of the completed repair runs: the repair prompt included the dataset hints text when present (Loc2Repair default, runtime/runner/stages.py). The same for both models and the pilot. No rerun.
+
+Frozen on 2026-12-03 after the scientific advisor approved the design and the three open points (baselines, ablation, evaluation from the completed repair runs with a live run). Main results were not inspected before the freeze. Any later change is recorded as a separate amendment (D13a, D13b, ...) with its reason.
