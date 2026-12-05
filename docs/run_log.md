@@ -97,3 +97,17 @@ Results and oracle bounds: docs/pilot_results.md (made by scripts/pilot_results.
 - Stops before anything runs unless the sandbox is Docker with the expected image and network. Stops on a watchdog stop, a failed extraction or a report for another task. A repair watchdog stop is recorded and returns a non-zero exit code.
 - Tests: 9 for the pipeline with fake commands, fake gate and fake Laya. 32 passed in total.
 - The real live demonstration waits until D13 is approved and frozen.
+
+## 2026-12-05: Exploration and Laya decisions on the main tasks
+
+- D13 frozen on 3 Dec after approval (commit bebc2f0). Everything below follows it.
+- Exploration: runs/main/explore/gemma4, 50 tasks, gate passed, watchdog final check passed.
+- Reports: 44 valid, 6 invalid. 5 "repository changed", each a single reproduction script (reproduction.py or reproduce_issue.py) written despite the read-only instruction. 1 timeout (600 s).
+- Exploration overhead: 8.09M input and 0.167M output tokens, 0.70 h, no missing usage. Valid reports 35 to 144 words (median 77). Difficulty given by Gemma: 34 easy, 10 medium, 0 hard.
+- Laya with report: 44 decisions, 0 fallbacks, 0 truncated, largest input 318 tokens; 32 to Gemma. The 6 tasks without a valid report go to Qwen (D13), so 32 Gemma and 18 Qwen in total.
+- Laya issue only (ablation): 50 decisions, 72 attempts, 23 truncated attempts, 22 shortened once, 1 fallback (still truncated), largest input 512 tokens; 27 to Gemma.
+- All routing decisions were made and saved before any main repair outcome was opened. SHA-256 of the files at this point:
+  - data/main/explore/laya_report.jsonl: c065656f4af68ae669120aa04280e9357b54a0c1abf8890e52482858b49c58ea
+  - data/main/explore/laya_issue.jsonl: 130bd3ad016e88d7d2db01f4800fbc3ff20850349531e812691ae0b8ca3b5237
+  - data/main/explore/reports.jsonl: 04b539bc2af15139ad1093184e965e99c7261f985a36acc5b0160a7867f27796
+  - runs/main/explore/gemma4/baseline.jsonl: 3ece6df6f818ca9a1cad365950aad90c07b4297adc330dfc315b29439dea8c0c
