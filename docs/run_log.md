@@ -118,3 +118,18 @@ Results and oracle bounds: docs/pilot_results.md (made by scripts/pilot_results.
 - scripts/clean_patches.py run on both runs, cleaned copies in data/main/scoring/ (originals unchanged, fingerprints fb35a65b012a1e64 and e1c887647f2bd2d0 checked after the run).
 - Qwen: 0 tasks cleaned. Gemma: 1 task, 236 paths removed (mpmath-1.3.0/ and mpmath.tar.gz). Kept in that patch: the fix in sympy/physics/units/unitsystem.py and the helper scripts patch_add.py and reproduce_issue.py.
 - Raw and cleaned patches will both be scored (D7).
+
+## 2026-12-06: Scoring preparation
+
+- Checks before building predictions: swebench 4.1.0, loc2repair at the pinned commit with no tracked local changes and dataset revision 78f471bf655a3137b2e8a75af1501690ec009ec3, 447G free on the Docker drive.
+- Harness predictions built in runs/main/harness/ with build-harness-predictions with default settings. Runs with a status other than ok and empty patches are left out.
+  - Qwen: 44 predictions. 6 timeouts left out.
+  - Gemma: 47 predictions. 1 timeout (django__django-11211) and 2 empty patches (django__django-11728, sphinx-doc__sphinx-7440) left out.
+  - Gemma cleaned: 1 prediction (sympy__sympy-24066), built from a one-task folder in data/main/scoring/gemma_d7_runs/. The other 49 Gemma patches are identical in the cleaned file and the original run, so only this task is scored again.
+- Checked: prediction IDs unique, all in docs/main_tasks.json, exactly the eligible rows, each patch identical to its run.
+- All 50 SWE-bench images pulled and verified. Image IDs and digests saved in docs/images.tsv. 442G free after the pull.
+- The 2 empty Gemma patches, checked in the trajectories:
+  - sphinx-doc__sphinx-7440: 21 steps, submitted without changing any file.
+  - django__django-11728: 3 steps. Step 2 had 23 commands in one reply, plus tool output written by the model itself. It was rejected with "Please always provide EXACTLY ONE action", so none of it ran. Step 3 claimed a fix and submitted. No file changed.
+  - Both are agent failures. Server, sandbox and exit codes were normal. Counted as unresolved, denominator 50 for each model (D8).
+- Scoring (92 evaluations: 44 + 47 + 1) not started. Waiting for the advisor's reply on the scoring environment until 7 Dec.
