@@ -1,7 +1,12 @@
 # Stage-Aware Model Routing for Coding Agents
 
-ITMO University, Master's research project (NIR), semester 1, 2026/27.
-Author: Swapnil Panchal. Supervisor: Prof. Sergey Ivanov. Scientific advisor: Mohammad Nour Al Awad.
+ITMO University, Master's research project (NIR), Semester 1, 2026/27.
+
+Author: Swapnil Panchal
+
+Supervisor: Prof. Sergey Ivanov
+
+Scientific Advisor: Mohammad Nour Al Awad
 
 ## Research question
 A coding-agent workflow has several stages such as repository exploration, implementation, debugging and verification etc. This research project studies whether these stages should use different LLMs depending on the capability each stage needs.
