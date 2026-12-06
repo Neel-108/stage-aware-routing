@@ -18,12 +18,13 @@ The first experiments focus on two stages: exploration and repair. An exploratio
 | Part | Status |
 |---|---|
 | Baseline pilot (20 tasks, Qwen and Gemma) | Done, scored locally |
-| Main repair runs (50 tasks, Qwen and Gemma) | Done, not scored yet |
-| Exploration step (Gemma report) | Implemented, tested on 1 pilot task |
-| Laya selection | Client implemented, tested on 1 pilot task |
+| Main repair runs (50 tasks, Qwen and Gemma) | Done, scoring prepared (91 raw + 1 cleaned prediction), not scored yet |
+| Exploration step (Gemma report) | Done on 50 main tasks, 44 valid reports |
+| Laya selection | 44 report-based decisions, 6 default fallbacks; all decisions finalized before scoring |
 | Routing policies (fixed, random, matched random, one-file rule, Laya) | Implemented, tested on synthetic data |
-| Comparison with baselines | Planned |
-| Ablation: Laya with and without the report | Planned |
+| One-task pipeline (live demonstration) | Implemented with tests, not run yet |
+| Comparison with baselines | Script ready with tests, waiting for scoring |
+| Ablation: Laya with and without the report | Decisions done, waiting for scoring |
 
 ## Hypothesis and constraints
 Hypothesis: Laya keeps a resolved rate close to always-Qwen while using fewer tokens and less time, with exploration and Laya costs included. A negative result is a valid outcome.
