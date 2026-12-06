@@ -111,3 +111,10 @@ Results and oracle bounds: docs/pilot_results.md (made by scripts/pilot_results.
   - data/main/explore/laya_issue.jsonl: 130bd3ad016e88d7d2db01f4800fbc3ff20850349531e812691ae0b8ca3b5237
   - data/main/explore/reports.jsonl: 04b539bc2af15139ad1093184e965e99c7261f985a36acc5b0160a7867f27796
   - runs/main/explore/gemma4/baseline.jsonl: 3ece6df6f818ca9a1cad365950aad90c07b4297adc330dfc315b29439dea8c0c
+
+## 2026-12-06: D7 cleaning before scoring
+
+- Path-only survey of all 100 repair patches: no D7 or environment-like files in Qwen r2; in Gemma r2 only sympy__sympy-24066 (1 modified file, 238 new files: a downloaded mpmath archive and its unpacked tree, plus 2 helper scripts). Led to D13a.
+- scripts/clean_patches.py run on both runs, cleaned copies in data/main/scoring/ (originals unchanged, fingerprints fb35a65b012a1e64 and e1c887647f2bd2d0 checked after the run).
+- Qwen: 0 tasks cleaned. Gemma: 1 task, 236 paths removed (mpmath-1.3.0/ and mpmath.tar.gz). Kept in that patch: the fix in sympy/physics/units/unitsystem.py and the helper scripts patch_add.py and reproduce_issue.py.
+- Raw and cleaned patches will both be scored (D7).
