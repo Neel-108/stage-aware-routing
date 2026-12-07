@@ -1,0 +1,88 @@
+{
+  "paired": [
+    {
+      "policy": "Laya with report",
+      "vs": "Matched random",
+      "only_policy": 4,
+      "only_ref": 5,
+      "mcnemar_p": 1.0,
+      "tokens_diff_M": [
+        -12.23,
+        -48.19,
+        15.54
+      ],
+      "tokens_paired_tasks": 50,
+      "hours_diff": [
+        0.21,
+        -1.82,
+        2.15
+      ],
+      "time_paired_tasks": 50
+    },
+    {
+      "policy": "Laya with report",
+      "vs": "Laya, issue only (ablation)",
+      "only_policy": 5,
+      "only_ref": 6,
+      "mcnemar_p": 1.0,
+      "tokens_diff_M": [
+        -7.3,
+        -26.43,
+        13.46
+      ],
+      "tokens_paired_tasks": 50,
+      "hours_diff": [
+        -0.53,
+        -2.23,
+        1.18
+      ],
+      "time_paired_tasks": 50
+    },
+    {
+      "policy": "Laya with report",
+      "vs": "One-file rule",
+      "only_policy": 4,
+      "only_ref": 4,
+      "mcnemar_p": 1.0,
+      "tokens_diff_M": [
+        -8.7,
+        -25.23,
+        6.63
+      ],
+      "tokens_paired_tasks": 50,
+      "hours_diff": [
+        -1.23,
+        -2.7,
+        0.01
+      ],
+      "time_paired_tasks": 50
+    }
+  ],
+  "matched_random_simulation": {
+    "seed": 2030,
+    "draws": 10000,
+    "tasks_to_gemma": 32,
+    "resolved": {
+      "laya": 28,
+      "mean": 25.811,
+      "low": 22,
+      "high": 30,
+      "tail_probability": 0.2084791520847915
+    },
+    "tokens_M": {
+      "laya": 58.865741,
+      "mean": 53.1669697807,
+      "low": 39.353426,
+      "high": 68.537801,
+      "tail_probability": 0.7548245175482452
+    },
+    "hours": {
+      "laya": 6.14706585611111,
+      "mean": 5.797969371332228,
+      "low": 4.670558391111111,
+      "high": 6.961525341944442,
+      "tail_probability": 0.7234276572342766
+    },
+    "at_least_as_many_resolved_and_fewer_tokens": 0.15328467153284672
+  }
+}
