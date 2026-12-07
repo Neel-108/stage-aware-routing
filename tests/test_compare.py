@@ -197,3 +197,23 @@ def test_oracle_marks_uncertain_bound():
     assert res["Time-oracle (bound)"]["rows"]["t1"]["bound_uncertain"] is False
     line = [l for l in C.summarize(ids, res) if l["policy"] == "Token-oracle (bound)"][0]
     assert line["bound_uncertain"] == 1
+
+
+def test_empty_patch_counts_as_unresolved():
+    row = {"instance_id": "a__a-1", "status": "ok", "predicted_diff": "",
+           "repair_usage": {"input_tokens": 10, "output_tokens": 5}, "elapsed_sec": 3.0}
+    assert C.repair_record(row, set(), set()) == {"solved": False, "tokens": 15, "sec": 3.0}
+
+
+def test_patch_without_score_still_stops():
+    row = {"instance_id": "a__a-1", "status": "ok", "predicted_diff": "diff --git a/x b/x\n",
+           "repair_usage": {}, "elapsed_sec": 1.0}
+    with pytest.raises(ValueError, match="has no score"):
+        C.repair_record(row, set(), set())
+
+
+def test_empty_patch_scored_resolved_stops():
+    row = {"instance_id": "a__a-1", "status": "ok", "predicted_diff": "  ",
+           "repair_usage": {}, "elapsed_sec": 1.0}
+    with pytest.raises(ValueError, match="empty patch but is scored as resolved"):
+        C.repair_record(row, {"a__a-1"}, set())

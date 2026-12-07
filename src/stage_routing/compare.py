@@ -38,13 +38,21 @@ def add(*values):
 def repair_record(row, resolved_ids, unresolved_ids):
     """Outcome, tokens and time of one repair run.
     Finished runs need a score. Timeouts are not scored and count as unresolved (D8).
+    Finished runs with an empty patch are not sent to the harness and also count as unresolved (D8).
+    A missing predicted_diff field is not treated as an empty patch.
     Any other status is unclassified and must be handled as an infrastructure case (D12)."""
     u = row.get("repair_usage") or {}
     status = row.get("status")
     if status == "ok":
+        empty = "predicted_diff" in row and not (
+            isinstance(row["predicted_diff"], str) and row["predicted_diff"].strip())
         if row["instance_id"] in resolved_ids:
+            if empty:
+                raise ValueError(f"{row['instance_id']} has an empty patch but is scored as resolved")
             solved = True
         elif row["instance_id"] in unresolved_ids:
+            solved = False
+        elif empty:
             solved = False
         else:
             raise ValueError(f"{row['instance_id']} finished but has no score")

@@ -1,0 +1,5114 @@
+{
+  "tasks": [
+    "astropy__astropy-13977",
+    "django__django-11138",
+    "django__django-11206",
+    "django__django-11211",
+    "django__django-11728",
+    "django__django-12406",
+    "django__django-12708",
+    "django__django-13023",
+    "django__django-13028",
+    "django__django-13033",
+    "django__django-13449",
+    "django__django-13551",
+    "django__django-13837",
+    "django__django-14140",
+    "django__django-14349",
+    "django__django-14500",
+    "django__django-14787",
+    "django__django-15098",
+    "django__django-15104",
+    "django__django-15161",
+    "django__django-15252",
+    "django__django-15569",
+    "django__django-15851",
+    "django__django-15863",
+    "django__django-15957",
+    "django__django-16256",
+    "django__django-16642",
+    "django__django-16819",
+    "django__django-16899",
+    "matplotlib__matplotlib-23476",
+    "pydata__xarray-6938",
+    "pylint-dev__pylint-6386",
+    "pytest-dev__pytest-5262",
+    "pytest-dev__pytest-7205",
+    "pytest-dev__pytest-7982",
+    "pytest-dev__pytest-8399",
+    "scikit-learn__scikit-learn-10908",
+    "scikit-learn__scikit-learn-14053",
+    "sphinx-doc__sphinx-7440",
+    "sphinx-doc__sphinx-8035",
+    "sphinx-doc__sphinx-9602",
+    "sympy__sympy-12419",
+    "sympy__sympy-13852",
+    "sympy__sympy-15345",
+    "sympy__sympy-16792",
+    "sympy__sympy-17655",
+    "sympy__sympy-19040",
+    "sympy__sympy-21612",
+    "sympy__sympy-24066",
+    "sympy__sympy-24661"
+  ],
+  "excluded": [],
+  "summary": [
+    {
+      "policy": "Always Qwen",
+      "resolved": 38,
+      "tasks": 50,
+      "to_gemma": 0,
+      "fallbacks": 0,
+      "tokens_M": 101.15,
+      "tokens_missing": 0,
+      "overhead_tokens_M": 0.0,
+      "overhead_tokens_missing": 0,
+      "hours": 10.03,
+      "time_missing": 0,
+      "overhead_hours": 0.0,
+      "overhead_time_missing": 0,
+      "bound_uncertain": 0,
+      "vs Always Gemma": {
+        "only_policy": 22,
+        "only_ref": 3,
+        "mcnemar_p": 0.0002,
+        "tokens_diff_M": [
+          74.77,
+          45.14,
+          109.71
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          6.62,
+          4.23,
+          9.03
+        ],
+        "time_paired_tasks": 50
+      }
+    },
+    {
+      "policy": "Always Gemma",
+      "resolved": 19,
+      "tasks": 50,
+      "to_gemma": 50,
+      "fallbacks": 0,
+      "tokens_M": 26.37,
+      "tokens_missing": 0,
+      "overhead_tokens_M": 0.0,
+      "overhead_tokens_missing": 0,
+      "hours": 3.41,
+      "time_missing": 0,
+      "overhead_hours": 0.0,
+      "overhead_time_missing": 0,
+      "bound_uncertain": 0,
+      "vs Always Qwen": {
+        "only_policy": 3,
+        "only_ref": 22,
+        "mcnemar_p": 0.0002,
+        "tokens_diff_M": [
+          -74.77,
+          -109.71,
+          -45.14
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          -6.62,
+          -9.03,
+          -4.23
+        ],
+        "time_paired_tasks": 50
+      }
+    },
+    {
+      "policy": "Random (p = 0.5)",
+      "resolved": 29,
+      "tasks": 50,
+      "to_gemma": 25,
+      "fallbacks": 0,
+      "tokens_M": 59.48,
+      "tokens_missing": 0,
+      "overhead_tokens_M": 0.0,
+      "overhead_tokens_missing": 0,
+      "hours": 6.98,
+      "time_missing": 0,
+      "overhead_hours": 0.0,
+      "overhead_time_missing": 0,
+      "bound_uncertain": 0,
+      "vs Always Qwen": {
+        "only_policy": 2,
+        "only_ref": 11,
+        "mcnemar_p": 0.0225,
+        "tokens_diff_M": [
+          -41.67,
+          -78.0,
+          -12.65
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          -3.05,
+          -5.15,
+          -1.13
+        ],
+        "time_paired_tasks": 50
+      },
+      "vs Always Gemma": {
+        "only_policy": 11,
+        "only_ref": 1,
+        "mcnemar_p": 0.0063,
+        "tokens_diff_M": [
+          33.11,
+          19.19,
+          48.59
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          3.57,
+          1.83,
+          5.52
+        ],
+        "time_paired_tasks": 50
+      }
+    },
+    {
+      "policy": "Matched random",
+      "resolved": 29,
+      "tasks": 50,
+      "to_gemma": 32,
+      "fallbacks": 0,
+      "tokens_M": 71.1,
+      "tokens_missing": 0,
+      "overhead_tokens_M": 0.0,
+      "overhead_tokens_missing": 0,
+      "hours": 5.94,
+      "time_missing": 0,
+      "overhead_hours": 0.0,
+      "overhead_time_missing": 0,
+      "bound_uncertain": 0,
+      "vs Always Qwen": {
+        "only_policy": 3,
+        "only_ref": 12,
+        "mcnemar_p": 0.0352,
+        "tokens_diff_M": [
+          -30.05,
+          -49.12,
+          -8.52
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          -4.1,
+          -6.25,
+          -2.02
+        ],
+        "time_paired_tasks": 50
+      },
+      "vs Always Gemma": {
+        "only_policy": 10,
+        "only_ref": 0,
+        "mcnemar_p": 0.002,
+        "tokens_diff_M": [
+          44.72,
+          21.53,
+          78.02
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          2.52,
+          1.07,
+          4.22
+        ],
+        "time_paired_tasks": 50
+      }
+    },
+    {
+      "policy": "One-file rule",
+      "resolved": 28,
+      "tasks": 50,
+      "to_gemma": 30,
+      "fallbacks": 6,
+      "tokens_M": 67.56,
+      "tokens_missing": 0,
+      "overhead_tokens_M": 8.256,
+      "overhead_tokens_missing": 0,
+      "hours": 7.38,
+      "time_missing": 0,
+      "overhead_hours": 0.701,
+      "overhead_time_missing": 0,
+      "bound_uncertain": 0,
+      "vs Always Qwen": {
+        "only_policy": 2,
+        "only_ref": 12,
+        "mcnemar_p": 0.0129,
+        "tokens_diff_M": [
+          -33.58,
+          -70.68,
+          -0.98
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          -2.66,
+          -4.89,
+          -0.57
+        ],
+        "time_paired_tasks": 50
+      },
+      "vs Always Gemma": {
+        "only_policy": 10,
+        "only_ref": 1,
+        "mcnemar_p": 0.0117,
+        "tokens_diff_M": [
+          41.19,
+          21.8,
+          66.52
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          3.96,
+          2.19,
+          6.04
+        ],
+        "time_paired_tasks": 50
+      }
+    },
+    {
+      "policy": "Laya with report",
+      "resolved": 28,
+      "tasks": 50,
+      "to_gemma": 32,
+      "fallbacks": 6,
+      "tokens_M": 58.87,
+      "tokens_missing": 0,
+      "overhead_tokens_M": 8.266,
+      "overhead_tokens_missing": 0,
+      "hours": 6.15,
+      "time_missing": 0,
+      "overhead_hours": 0.702,
+      "overhead_time_missing": 0,
+      "bound_uncertain": 0,
+      "vs Always Qwen": {
+        "only_policy": 3,
+        "only_ref": 13,
+        "mcnemar_p": 0.0213,
+        "tokens_diff_M": [
+          -42.28,
+          -80.08,
+          -8.35
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          -3.89,
+          -6.24,
+          -1.65
+        ],
+        "time_paired_tasks": 50
+      },
+      "vs Always Gemma": {
+        "only_policy": 9,
+        "only_ref": 0,
+        "mcnemar_p": 0.0039,
+        "tokens_diff_M": [
+          32.49,
+          15.77,
+          56.1
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          2.73,
+          1.35,
+          4.44
+        ],
+        "time_paired_tasks": 50
+      }
+    },
+    {
+      "policy": "Laya, issue only (ablation)",
+      "resolved": 29,
+      "tasks": 50,
+      "to_gemma": 27,
+      "fallbacks": 1,
+      "tokens_M": 66.17,
+      "tokens_missing": 0,
+      "overhead_tokens_M": 0.028,
+      "overhead_tokens_missing": 0,
+      "hours": 6.67,
+      "time_missing": 0,
+      "overhead_hours": 0.001,
+      "overhead_time_missing": 0,
+      "bound_uncertain": 0,
+      "vs Always Qwen": {
+        "only_policy": 2,
+        "only_ref": 11,
+        "mcnemar_p": 0.0225,
+        "tokens_diff_M": [
+          -34.98,
+          -70.6,
+          -6.96
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          -3.36,
+          -5.63,
+          -1.27
+        ],
+        "time_paired_tasks": 50
+      },
+      "vs Always Gemma": {
+        "only_policy": 11,
+        "only_ref": 1,
+        "mcnemar_p": 0.0063,
+        "tokens_diff_M": [
+          39.79,
+          25.14,
+          55.39
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          3.26,
+          1.76,
+          4.95
+        ],
+        "time_paired_tasks": 50
+      }
+    },
+    {
+      "policy": "Token-oracle (bound)",
+      "resolved": 41,
+      "tasks": 50,
+      "to_gemma": 28,
+      "fallbacks": 0,
+      "tokens_M": 63.64,
+      "tokens_missing": 0,
+      "overhead_tokens_M": 0.0,
+      "overhead_tokens_missing": 0,
+      "hours": 5.6,
+      "time_missing": 0,
+      "overhead_hours": 0.0,
+      "overhead_time_missing": 0,
+      "bound_uncertain": 0,
+      "vs Always Qwen": {
+        "only_policy": 3,
+        "only_ref": 0,
+        "mcnemar_p": 0.25,
+        "tokens_diff_M": [
+          -37.5,
+          -51.19,
+          -24.76
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          -4.43,
+          -6.56,
+          -2.56
+        ],
+        "time_paired_tasks": 50
+      },
+      "vs Always Gemma": {
+        "only_policy": 22,
+        "only_ref": 0,
+        "mcnemar_p": 0.0,
+        "tokens_diff_M": [
+          37.27,
+          8.16,
+          73.56
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          2.19,
+          0.5,
+          4.0
+        ],
+        "time_paired_tasks": 50
+      }
+    },
+    {
+      "policy": "Time-oracle (bound)",
+      "resolved": 41,
+      "tasks": 50,
+      "to_gemma": 25,
+      "fallbacks": 0,
+      "tokens_M": 66.31,
+      "tokens_missing": 0,
+      "overhead_tokens_M": 0.0,
+      "overhead_tokens_missing": 0,
+      "hours": 5.43,
+      "time_missing": 0,
+      "overhead_hours": 0.0,
+      "overhead_time_missing": 0,
+      "bound_uncertain": 0,
+      "vs Always Qwen": {
+        "only_policy": 3,
+        "only_ref": 0,
+        "mcnemar_p": 0.25,
+        "tokens_diff_M": [
+          -34.83,
+          -48.85,
+          -22.11
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          -4.6,
+          -6.69,
+          -2.76
+        ],
+        "time_paired_tasks": 50
+      },
+      "vs Always Gemma": {
+        "only_policy": 22,
+        "only_ref": 0,
+        "mcnemar_p": 0.0,
+        "tokens_diff_M": [
+          39.94,
+          10.81,
+          75.84
+        ],
+        "tokens_paired_tasks": 50,
+        "hours_diff": [
+          2.02,
+          0.32,
+          3.88
+        ],
+        "time_paired_tasks": 50
+      }
+    }
+  ],
+  "per_task": {
+    "Always Qwen": {
+      "astropy__astropy-13977": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1476124.0,
+        "repair_sec": 1802.342335,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1476124.0,
+        "sec": 1802.342335
+      },
+      "django__django-11138": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2523997.0,
+        "repair_sec": 1805.398326,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2523997.0,
+        "sec": 1805.398326
+      },
+      "django__django-11206": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 315534.0,
+        "repair_sec": 1805.227122,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 315534.0,
+        "sec": 1805.227122
+      },
+      "django__django-11211": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2276898.0,
+        "repair_sec": 494.269552,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2276898.0,
+        "sec": 494.269552
+      },
+      "django__django-11728": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 361849.0,
+        "repair_sec": 246.842271,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 361849.0,
+        "sec": 246.842271
+      },
+      "django__django-12406": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2000373.0,
+        "repair_sec": 770.583207,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2000373.0,
+        "sec": 770.583207
+      },
+      "django__django-12708": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1369149.0,
+        "repair_sec": 444.823951,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1369149.0,
+        "sec": 444.823951
+      },
+      "django__django-13023": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 264745.0,
+        "repair_sec": 147.620649,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 264745.0,
+        "sec": 147.620649
+      },
+      "django__django-13028": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1393991.0,
+        "repair_sec": 600.213215,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1393991.0,
+        "sec": 600.213215
+      },
+      "django__django-13033": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1084425.0,
+        "repair_sec": 441.128886,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1084425.0,
+        "sec": 441.128886
+      },
+      "django__django-13449": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 4338791.0,
+        "repair_sec": 1805.563818,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 4338791.0,
+        "sec": 1805.563818
+      },
+      "django__django-13551": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1038512.0,
+        "repair_sec": 520.675687,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1038512.0,
+        "sec": 520.675687
+      },
+      "django__django-13837": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1995195.0,
+        "repair_sec": 1805.517578,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1995195.0,
+        "sec": 1805.517578
+      },
+      "django__django-14140": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1346051.0,
+        "repair_sec": 317.222515,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1346051.0,
+        "sec": 317.222515
+      },
+      "django__django-14349": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1576255.0,
+        "repair_sec": 1141.282489,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1576255.0,
+        "sec": 1141.282489
+      },
+      "django__django-14500": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1115407.0,
+        "repair_sec": 433.245703,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1115407.0,
+        "sec": 433.245703
+      },
+      "django__django-14787": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 619158.0,
+        "repair_sec": 498.045713,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 619158.0,
+        "sec": 498.045713
+      },
+      "django__django-15098": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3453199.0,
+        "repair_sec": 1321.563975,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3453199.0,
+        "sec": 1321.563975
+      },
+      "django__django-15104": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2804682.0,
+        "repair_sec": 955.49256,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2804682.0,
+        "sec": 955.49256
+      },
+      "django__django-15161": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2489765.0,
+        "repair_sec": 737.870495,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2489765.0,
+        "sec": 737.870495
+      },
+      "django__django-15252": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 13442677.0,
+        "repair_sec": 1759.11612,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 13442677.0,
+        "sec": 1759.11612
+      },
+      "django__django-15569": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1407861.0,
+        "repair_sec": 252.323363,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1407861.0,
+        "sec": 252.323363
+      },
+      "django__django-15851": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 395113.0,
+        "repair_sec": 137.374043,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 395113.0,
+        "sec": 137.374043
+      },
+      "django__django-15863": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 534708.0,
+        "repair_sec": 310.469598,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 534708.0,
+        "sec": 310.469598
+      },
+      "django__django-15957": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3481845.0,
+        "repair_sec": 577.795276,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3481845.0,
+        "sec": 577.795276
+      },
+      "django__django-16256": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2450493.0,
+        "repair_sec": 360.178969,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2450493.0,
+        "sec": 360.178969
+      },
+      "django__django-16642": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 418140.0,
+        "repair_sec": 417.810875,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 418140.0,
+        "sec": 417.810875
+      },
+      "django__django-16819": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2758733.0,
+        "repair_sec": 1035.612094,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2758733.0,
+        "sec": 1035.612094
+      },
+      "django__django-16899": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 592781.0,
+        "repair_sec": 185.838531,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 592781.0,
+        "sec": 185.838531
+      },
+      "matplotlib__matplotlib-23476": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3935494.0,
+        "repair_sec": 1421.959106,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3935494.0,
+        "sec": 1421.959106
+      },
+      "pydata__xarray-6938": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2070662.0,
+        "repair_sec": 708.445003,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2070662.0,
+        "sec": 708.445003
+      },
+      "pylint-dev__pylint-6386": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2123772.0,
+        "repair_sec": 688.493509,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2123772.0,
+        "sec": 688.493509
+      },
+      "pytest-dev__pytest-5262": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1627559.0,
+        "repair_sec": 425.990351,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1627559.0,
+        "sec": 425.990351
+      },
+      "pytest-dev__pytest-7205": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 3070975.0,
+        "repair_sec": 1041.612035,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3070975.0,
+        "sec": 1041.612035
+      },
+      "pytest-dev__pytest-7982": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2677366.0,
+        "repair_sec": 588.633839,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2677366.0,
+        "sec": 588.633839
+      },
+      "pytest-dev__pytest-8399": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3009018.0,
+        "repair_sec": 421.638234,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3009018.0,
+        "sec": 421.638234
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 379749.0,
+        "repair_sec": 216.170393,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 379749.0,
+        "sec": 216.170393
+      },
+      "scikit-learn__scikit-learn-14053": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 344984.0,
+        "repair_sec": 160.676297,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 344984.0,
+        "sec": 160.676297
+      },
+      "sphinx-doc__sphinx-7440": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3572674.0,
+        "repair_sec": 757.415937,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3572674.0,
+        "sec": 757.415937
+      },
+      "sphinx-doc__sphinx-8035": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 4096085.0,
+        "repair_sec": 1137.590705,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 4096085.0,
+        "sec": 1137.590705
+      },
+      "sphinx-doc__sphinx-9602": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3521052.0,
+        "repair_sec": 701.99979,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3521052.0,
+        "sec": 701.99979
+      },
+      "sympy__sympy-12419": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 813296.0,
+        "repair_sec": 255.696015,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 813296.0,
+        "sec": 255.696015
+      },
+      "sympy__sympy-13852": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1058206.0,
+        "repair_sec": 311.468401,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1058206.0,
+        "sec": 311.468401
+      },
+      "sympy__sympy-15345": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 602031.0,
+        "repair_sec": 303.704439,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 602031.0,
+        "sec": 303.704439
+      },
+      "sympy__sympy-16792": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2548184.0,
+        "repair_sec": 380.740432,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2548184.0,
+        "sec": 380.740432
+      },
+      "sympy__sympy-17655": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2523471.0,
+        "repair_sec": 998.944762,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2523471.0,
+        "sec": 998.944762
+      },
+      "sympy__sympy-19040": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2459971.0,
+        "repair_sec": 1802.441216,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2459971.0,
+        "sec": 1802.441216
+      },
+      "sympy__sympy-21612": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 149103.0,
+        "repair_sec": 105.925915,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 149103.0,
+        "sec": 105.925915
+      },
+      "sympy__sympy-24066": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 652475.0,
+        "repair_sec": 303.706707,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 652475.0,
+        "sec": 303.706707
+      },
+      "sympy__sympy-24661": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 585134.0,
+        "repair_sec": 261.079132,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 585134.0,
+        "sec": 261.079132
+      }
+    },
+    "Always Gemma": {
+      "astropy__astropy-13977": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 404703.0,
+        "repair_sec": 430.484204,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 404703.0,
+        "sec": 430.484204
+      },
+      "django__django-11138": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 931560.0,
+        "repair_sec": 252.336561,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 931560.0,
+        "sec": 252.336561
+      },
+      "django__django-11206": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 112318.0,
+        "repair_sec": 192.28197,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 112318.0,
+        "sec": 192.28197
+      },
+      "django__django-11211": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 8968139.0,
+        "repair_sec": 1805.348821,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 8968139.0,
+        "sec": 1805.348821
+      },
+      "django__django-11728": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 54416.0,
+        "repair_sec": 191.606123,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 54416.0,
+        "sec": 191.606123
+      },
+      "django__django-12406": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 186051.0,
+        "repair_sec": 440.827606,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 186051.0,
+        "sec": 440.827606
+      },
+      "django__django-12708": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 666601.0,
+        "repair_sec": 588.830625,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 666601.0,
+        "sec": 588.830625
+      },
+      "django__django-13023": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 195498.0,
+        "repair_sec": 204.189446,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 195498.0,
+        "sec": 204.189446
+      },
+      "django__django-13028": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 60442.0,
+        "repair_sec": 44.502587,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 60442.0,
+        "sec": 44.502587
+      },
+      "django__django-13033": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 541778.0,
+        "repair_sec": 208.050466,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 541778.0,
+        "sec": 208.050466
+      },
+      "django__django-13449": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 1295462.0,
+        "repair_sec": 278.193166,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1295462.0,
+        "sec": 278.193166
+      },
+      "django__django-13551": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 229152.0,
+        "repair_sec": 123.016981,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 229152.0,
+        "sec": 123.016981
+      },
+      "django__django-13837": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 52281.0,
+        "repair_sec": 111.353929,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 52281.0,
+        "sec": 111.353929
+      },
+      "django__django-14140": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 314473.0,
+        "repair_sec": 101.168381,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 314473.0,
+        "sec": 101.168381
+      },
+      "django__django-14349": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 82728.0,
+        "repair_sec": 74.895361,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 82728.0,
+        "sec": 74.895361
+      },
+      "django__django-14500": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 373895.0,
+        "repair_sec": 88.999517,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 373895.0,
+        "sec": 88.999517
+      },
+      "django__django-14787": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 128894.0,
+        "repair_sec": 80.037388,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 128894.0,
+        "sec": 80.037388
+      },
+      "django__django-15098": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 225771.0,
+        "repair_sec": 123.127731,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 225771.0,
+        "sec": 123.127731
+      },
+      "django__django-15104": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 45439.0,
+        "repair_sec": 73.882318,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 45439.0,
+        "sec": 73.882318
+      },
+      "django__django-15161": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 405561.0,
+        "repair_sec": 89.597542,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 405561.0,
+        "sec": 89.597542
+      },
+      "django__django-15252": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 163916.0,
+        "repair_sec": 147.931313,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 163916.0,
+        "sec": 147.931313
+      },
+      "django__django-15569": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 207480.0,
+        "repair_sec": 53.822341,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 207480.0,
+        "sec": 53.822341
+      },
+      "django__django-15851": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 957100.0,
+        "repair_sec": 655.58531,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 957100.0,
+        "sec": 655.58531
+      },
+      "django__django-15863": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 171450.0,
+        "repair_sec": 50.917966,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 171450.0,
+        "sec": 50.917966
+      },
+      "django__django-15957": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1710259.0,
+        "repair_sec": 600.917753,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1710259.0,
+        "sec": 600.917753
+      },
+      "django__django-16256": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1190673.0,
+        "repair_sec": 678.088185,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1190673.0,
+        "sec": 678.088185
+      },
+      "django__django-16642": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120544.0,
+        "repair_sec": 56.562511,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 120544.0,
+        "sec": 56.562511
+      },
+      "django__django-16819": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 286202.0,
+        "repair_sec": 437.119064,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 286202.0,
+        "sec": 437.119064
+      },
+      "django__django-16899": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 133396.0,
+        "repair_sec": 396.056789,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 133396.0,
+        "sec": 396.056789
+      },
+      "matplotlib__matplotlib-23476": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 206344.0,
+        "repair_sec": 98.727087,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 206344.0,
+        "sec": 98.727087
+      },
+      "pydata__xarray-6938": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 419595.0,
+        "repair_sec": 434.515987,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 419595.0,
+        "sec": 434.515987
+      },
+      "pylint-dev__pylint-6386": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 355018.0,
+        "repair_sec": 170.043047,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 355018.0,
+        "sec": 170.043047
+      },
+      "pytest-dev__pytest-5262": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120562.0,
+        "repair_sec": 80.679928,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 120562.0,
+        "sec": 80.679928
+      },
+      "pytest-dev__pytest-7205": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 197110.0,
+        "repair_sec": 162.110316,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 197110.0,
+        "sec": 162.110316
+      },
+      "pytest-dev__pytest-7982": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 39522.0,
+        "repair_sec": 144.352808,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 39522.0,
+        "sec": 144.352808
+      },
+      "pytest-dev__pytest-8399": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 131562.0,
+        "repair_sec": 93.845373,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 131562.0,
+        "sec": 93.845373
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 145941.0,
+        "repair_sec": 47.154698,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 145941.0,
+        "sec": 47.154698
+      },
+      "scikit-learn__scikit-learn-14053": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 154444.0,
+        "repair_sec": 61.880701,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 154444.0,
+        "sec": 61.880701
+      },
+      "sphinx-doc__sphinx-7440": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 142390.0,
+        "repair_sec": 41.049583,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 142390.0,
+        "sec": 41.049583
+      },
+      "sphinx-doc__sphinx-8035": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 366293.0,
+        "repair_sec": 90.665515,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 366293.0,
+        "sec": 90.665515
+      },
+      "sphinx-doc__sphinx-9602": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 207760.0,
+        "repair_sec": 92.327564,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 207760.0,
+        "sec": 92.327564
+      },
+      "sympy__sympy-12419": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 547624.0,
+        "repair_sec": 210.583628,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 547624.0,
+        "sec": 210.583628
+      },
+      "sympy__sympy-13852": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 138220.0,
+        "repair_sec": 443.529467,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 138220.0,
+        "sec": 443.529467
+      },
+      "sympy__sympy-15345": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 572450.0,
+        "repair_sec": 168.153773,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 572450.0,
+        "sec": 168.153773
+      },
+      "sympy__sympy-16792": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 663153.0,
+        "repair_sec": 128.06893,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 663153.0,
+        "sec": 128.06893
+      },
+      "sympy__sympy-17655": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 496399.0,
+        "repair_sec": 293.416842,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 496399.0,
+        "sec": 293.416842
+      },
+      "sympy__sympy-19040": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 832536.0,
+        "repair_sec": 285.375912,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 832536.0,
+        "sec": 285.375912
+      },
+      "sympy__sympy-21612": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 130655.0,
+        "repair_sec": 101.117238,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 130655.0,
+        "sec": 101.117238
+      },
+      "sympy__sympy-24066": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 162211.0,
+        "repair_sec": 467.852987,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 162211.0,
+        "sec": 467.852987
+      },
+      "sympy__sympy-24661": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 126807.0,
+        "repair_sec": 95.043132,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 126807.0,
+        "sec": 95.043132
+      }
+    },
+    "Random (p = 0.5)": {
+      "astropy__astropy-13977": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 404703.0,
+        "repair_sec": 430.484204,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 404703.0,
+        "sec": 430.484204
+      },
+      "django__django-11138": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 931560.0,
+        "repair_sec": 252.336561,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 931560.0,
+        "sec": 252.336561
+      },
+      "django__django-11206": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 112318.0,
+        "repair_sec": 192.28197,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 112318.0,
+        "sec": 192.28197
+      },
+      "django__django-11211": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 8968139.0,
+        "repair_sec": 1805.348821,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 8968139.0,
+        "sec": 1805.348821
+      },
+      "django__django-11728": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 361849.0,
+        "repair_sec": 246.842271,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 361849.0,
+        "sec": 246.842271
+      },
+      "django__django-12406": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2000373.0,
+        "repair_sec": 770.583207,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2000373.0,
+        "sec": 770.583207
+      },
+      "django__django-12708": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 666601.0,
+        "repair_sec": 588.830625,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 666601.0,
+        "sec": 588.830625
+      },
+      "django__django-13023": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 264745.0,
+        "repair_sec": 147.620649,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 264745.0,
+        "sec": 147.620649
+      },
+      "django__django-13028": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 60442.0,
+        "repair_sec": 44.502587,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 60442.0,
+        "sec": 44.502587
+      },
+      "django__django-13033": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 541778.0,
+        "repair_sec": 208.050466,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 541778.0,
+        "sec": 208.050466
+      },
+      "django__django-13449": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 4338791.0,
+        "repair_sec": 1805.563818,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 4338791.0,
+        "sec": 1805.563818
+      },
+      "django__django-13551": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1038512.0,
+        "repair_sec": 520.675687,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1038512.0,
+        "sec": 520.675687
+      },
+      "django__django-13837": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1995195.0,
+        "repair_sec": 1805.517578,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1995195.0,
+        "sec": 1805.517578
+      },
+      "django__django-14140": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1346051.0,
+        "repair_sec": 317.222515,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1346051.0,
+        "sec": 317.222515
+      },
+      "django__django-14349": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1576255.0,
+        "repair_sec": 1141.282489,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1576255.0,
+        "sec": 1141.282489
+      },
+      "django__django-14500": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 373895.0,
+        "repair_sec": 88.999517,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 373895.0,
+        "sec": 88.999517
+      },
+      "django__django-14787": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 128894.0,
+        "repair_sec": 80.037388,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 128894.0,
+        "sec": 80.037388
+      },
+      "django__django-15098": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3453199.0,
+        "repair_sec": 1321.563975,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3453199.0,
+        "sec": 1321.563975
+      },
+      "django__django-15104": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 45439.0,
+        "repair_sec": 73.882318,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 45439.0,
+        "sec": 73.882318
+      },
+      "django__django-15161": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2489765.0,
+        "repair_sec": 737.870495,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2489765.0,
+        "sec": 737.870495
+      },
+      "django__django-15252": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 163916.0,
+        "repair_sec": 147.931313,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 163916.0,
+        "sec": 147.931313
+      },
+      "django__django-15569": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 207480.0,
+        "repair_sec": 53.822341,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 207480.0,
+        "sec": 53.822341
+      },
+      "django__django-15851": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 395113.0,
+        "repair_sec": 137.374043,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 395113.0,
+        "sec": 137.374043
+      },
+      "django__django-15863": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 534708.0,
+        "repair_sec": 310.469598,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 534708.0,
+        "sec": 310.469598
+      },
+      "django__django-15957": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1710259.0,
+        "repair_sec": 600.917753,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1710259.0,
+        "sec": 600.917753
+      },
+      "django__django-16256": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1190673.0,
+        "repair_sec": 678.088185,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1190673.0,
+        "sec": 678.088185
+      },
+      "django__django-16642": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 418140.0,
+        "repair_sec": 417.810875,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 418140.0,
+        "sec": 417.810875
+      },
+      "django__django-16819": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 286202.0,
+        "repair_sec": 437.119064,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 286202.0,
+        "sec": 437.119064
+      },
+      "django__django-16899": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 133396.0,
+        "repair_sec": 396.056789,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 133396.0,
+        "sec": 396.056789
+      },
+      "matplotlib__matplotlib-23476": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3935494.0,
+        "repair_sec": 1421.959106,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3935494.0,
+        "sec": 1421.959106
+      },
+      "pydata__xarray-6938": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 419595.0,
+        "repair_sec": 434.515987,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 419595.0,
+        "sec": 434.515987
+      },
+      "pylint-dev__pylint-6386": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2123772.0,
+        "repair_sec": 688.493509,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2123772.0,
+        "sec": 688.493509
+      },
+      "pytest-dev__pytest-5262": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1627559.0,
+        "repair_sec": 425.990351,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1627559.0,
+        "sec": 425.990351
+      },
+      "pytest-dev__pytest-7205": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 197110.0,
+        "repair_sec": 162.110316,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 197110.0,
+        "sec": 162.110316
+      },
+      "pytest-dev__pytest-7982": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 39522.0,
+        "repair_sec": 144.352808,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 39522.0,
+        "sec": 144.352808
+      },
+      "pytest-dev__pytest-8399": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 131562.0,
+        "repair_sec": 93.845373,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 131562.0,
+        "sec": 93.845373
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 379749.0,
+        "repair_sec": 216.170393,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 379749.0,
+        "sec": 216.170393
+      },
+      "scikit-learn__scikit-learn-14053": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 344984.0,
+        "repair_sec": 160.676297,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 344984.0,
+        "sec": 160.676297
+      },
+      "sphinx-doc__sphinx-7440": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3572674.0,
+        "repair_sec": 757.415937,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3572674.0,
+        "sec": 757.415937
+      },
+      "sphinx-doc__sphinx-8035": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 366293.0,
+        "repair_sec": 90.665515,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 366293.0,
+        "sec": 90.665515
+      },
+      "sphinx-doc__sphinx-9602": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 207760.0,
+        "repair_sec": 92.327564,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 207760.0,
+        "sec": 92.327564
+      },
+      "sympy__sympy-12419": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 813296.0,
+        "repair_sec": 255.696015,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 813296.0,
+        "sec": 255.696015
+      },
+      "sympy__sympy-13852": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 138220.0,
+        "repair_sec": 443.529467,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 138220.0,
+        "sec": 443.529467
+      },
+      "sympy__sympy-15345": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 602031.0,
+        "repair_sec": 303.704439,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 602031.0,
+        "sec": 303.704439
+      },
+      "sympy__sympy-16792": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2548184.0,
+        "repair_sec": 380.740432,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2548184.0,
+        "sec": 380.740432
+      },
+      "sympy__sympy-17655": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2523471.0,
+        "repair_sec": 998.944762,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2523471.0,
+        "sec": 998.944762
+      },
+      "sympy__sympy-19040": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2459971.0,
+        "repair_sec": 1802.441216,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2459971.0,
+        "sec": 1802.441216
+      },
+      "sympy__sympy-21612": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 130655.0,
+        "repair_sec": 101.117238,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 130655.0,
+        "sec": 101.117238
+      },
+      "sympy__sympy-24066": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 652475.0,
+        "repair_sec": 303.706707,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 652475.0,
+        "sec": 303.706707
+      },
+      "sympy__sympy-24661": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 126807.0,
+        "repair_sec": 95.043132,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 126807.0,
+        "sec": 95.043132
+      }
+    },
+    "Matched random": {
+      "astropy__astropy-13977": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 404703.0,
+        "repair_sec": 430.484204,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 404703.0,
+        "sec": 430.484204
+      },
+      "django__django-11138": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 931560.0,
+        "repair_sec": 252.336561,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 931560.0,
+        "sec": 252.336561
+      },
+      "django__django-11206": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 112318.0,
+        "repair_sec": 192.28197,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 112318.0,
+        "sec": 192.28197
+      },
+      "django__django-11211": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 8968139.0,
+        "repair_sec": 1805.348821,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 8968139.0,
+        "sec": 1805.348821
+      },
+      "django__django-11728": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 54416.0,
+        "repair_sec": 191.606123,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 54416.0,
+        "sec": 191.606123
+      },
+      "django__django-12406": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2000373.0,
+        "repair_sec": 770.583207,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2000373.0,
+        "sec": 770.583207
+      },
+      "django__django-12708": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1369149.0,
+        "repair_sec": 444.823951,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1369149.0,
+        "sec": 444.823951
+      },
+      "django__django-13023": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 195498.0,
+        "repair_sec": 204.189446,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 195498.0,
+        "sec": 204.189446
+      },
+      "django__django-13028": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1393991.0,
+        "repair_sec": 600.213215,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1393991.0,
+        "sec": 600.213215
+      },
+      "django__django-13033": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 541778.0,
+        "repair_sec": 208.050466,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 541778.0,
+        "sec": 208.050466
+      },
+      "django__django-13449": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 1295462.0,
+        "repair_sec": 278.193166,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1295462.0,
+        "sec": 278.193166
+      },
+      "django__django-13551": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 229152.0,
+        "repair_sec": 123.016981,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 229152.0,
+        "sec": 123.016981
+      },
+      "django__django-13837": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 52281.0,
+        "repair_sec": 111.353929,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 52281.0,
+        "sec": 111.353929
+      },
+      "django__django-14140": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 314473.0,
+        "repair_sec": 101.168381,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 314473.0,
+        "sec": 101.168381
+      },
+      "django__django-14349": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 82728.0,
+        "repair_sec": 74.895361,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 82728.0,
+        "sec": 74.895361
+      },
+      "django__django-14500": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 373895.0,
+        "repair_sec": 88.999517,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 373895.0,
+        "sec": 88.999517
+      },
+      "django__django-14787": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 128894.0,
+        "repair_sec": 80.037388,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 128894.0,
+        "sec": 80.037388
+      },
+      "django__django-15098": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3453199.0,
+        "repair_sec": 1321.563975,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3453199.0,
+        "sec": 1321.563975
+      },
+      "django__django-15104": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 45439.0,
+        "repair_sec": 73.882318,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 45439.0,
+        "sec": 73.882318
+      },
+      "django__django-15161": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 405561.0,
+        "repair_sec": 89.597542,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 405561.0,
+        "sec": 89.597542
+      },
+      "django__django-15252": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 13442677.0,
+        "repair_sec": 1759.11612,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 13442677.0,
+        "sec": 1759.11612
+      },
+      "django__django-15569": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 207480.0,
+        "repair_sec": 53.822341,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 207480.0,
+        "sec": 53.822341
+      },
+      "django__django-15851": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 957100.0,
+        "repair_sec": 655.58531,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 957100.0,
+        "sec": 655.58531
+      },
+      "django__django-15863": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 171450.0,
+        "repair_sec": 50.917966,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 171450.0,
+        "sec": 50.917966
+      },
+      "django__django-15957": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3481845.0,
+        "repair_sec": 577.795276,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3481845.0,
+        "sec": 577.795276
+      },
+      "django__django-16256": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1190673.0,
+        "repair_sec": 678.088185,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1190673.0,
+        "sec": 678.088185
+      },
+      "django__django-16642": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 418140.0,
+        "repair_sec": 417.810875,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 418140.0,
+        "sec": 417.810875
+      },
+      "django__django-16819": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2758733.0,
+        "repair_sec": 1035.612094,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2758733.0,
+        "sec": 1035.612094
+      },
+      "django__django-16899": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 592781.0,
+        "repair_sec": 185.838531,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 592781.0,
+        "sec": 185.838531
+      },
+      "matplotlib__matplotlib-23476": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3935494.0,
+        "repair_sec": 1421.959106,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3935494.0,
+        "sec": 1421.959106
+      },
+      "pydata__xarray-6938": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 419595.0,
+        "repair_sec": 434.515987,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 419595.0,
+        "sec": 434.515987
+      },
+      "pylint-dev__pylint-6386": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2123772.0,
+        "repair_sec": 688.493509,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2123772.0,
+        "sec": 688.493509
+      },
+      "pytest-dev__pytest-5262": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120562.0,
+        "repair_sec": 80.679928,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 120562.0,
+        "sec": 80.679928
+      },
+      "pytest-dev__pytest-7205": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 197110.0,
+        "repair_sec": 162.110316,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 197110.0,
+        "sec": 162.110316
+      },
+      "pytest-dev__pytest-7982": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2677366.0,
+        "repair_sec": 588.633839,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2677366.0,
+        "sec": 588.633839
+      },
+      "pytest-dev__pytest-8399": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3009018.0,
+        "repair_sec": 421.638234,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3009018.0,
+        "sec": 421.638234
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 145941.0,
+        "repair_sec": 47.154698,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 145941.0,
+        "sec": 47.154698
+      },
+      "scikit-learn__scikit-learn-14053": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 154444.0,
+        "repair_sec": 61.880701,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 154444.0,
+        "sec": 61.880701
+      },
+      "sphinx-doc__sphinx-7440": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3572674.0,
+        "repair_sec": 757.415937,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3572674.0,
+        "sec": 757.415937
+      },
+      "sphinx-doc__sphinx-8035": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 366293.0,
+        "repair_sec": 90.665515,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 366293.0,
+        "sec": 90.665515
+      },
+      "sphinx-doc__sphinx-9602": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 207760.0,
+        "repair_sec": 92.327564,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 207760.0,
+        "sec": 92.327564
+      },
+      "sympy__sympy-12419": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 547624.0,
+        "repair_sec": 210.583628,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 547624.0,
+        "sec": 210.583628
+      },
+      "sympy__sympy-13852": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1058206.0,
+        "repair_sec": 311.468401,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1058206.0,
+        "sec": 311.468401
+      },
+      "sympy__sympy-15345": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 572450.0,
+        "repair_sec": 168.153773,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 572450.0,
+        "sec": 168.153773
+      },
+      "sympy__sympy-16792": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2548184.0,
+        "repair_sec": 380.740432,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2548184.0,
+        "sec": 380.740432
+      },
+      "sympy__sympy-17655": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 496399.0,
+        "repair_sec": 293.416842,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 496399.0,
+        "sec": 293.416842
+      },
+      "sympy__sympy-19040": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2459971.0,
+        "repair_sec": 1802.441216,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2459971.0,
+        "sec": 1802.441216
+      },
+      "sympy__sympy-21612": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 130655.0,
+        "repair_sec": 101.117238,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 130655.0,
+        "sec": 101.117238
+      },
+      "sympy__sympy-24066": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 652475.0,
+        "repair_sec": 303.706707,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 652475.0,
+        "sec": 303.706707
+      },
+      "sympy__sympy-24661": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 126807.0,
+        "repair_sec": 95.043132,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 126807.0,
+        "sec": 95.043132
+      }
+    },
+    "One-file rule": {
+      "astropy__astropy-13977": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1476124.0,
+        "repair_sec": 1802.342335,
+        "overhead_tokens": 43425.0,
+        "overhead_sec": 22.343194,
+        "tokens": 1519549.0,
+        "sec": 1824.685529
+      },
+      "django__django-11138": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2523997.0,
+        "repair_sec": 1805.398326,
+        "overhead_tokens": 13449.0,
+        "overhead_sec": 55.928571,
+        "tokens": 2537446.0,
+        "sec": 1861.326897
+      },
+      "django__django-11206": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 112318.0,
+        "repair_sec": 192.28197,
+        "overhead_tokens": 10313.0,
+        "overhead_sec": 42.23363,
+        "tokens": 122631.0,
+        "sec": 234.5156
+      },
+      "django__django-11211": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 8968139.0,
+        "repair_sec": 1805.348821,
+        "overhead_tokens": 22133.0,
+        "overhead_sec": 31.297962,
+        "tokens": 8990272.0,
+        "sec": 1836.6467830000001
+      },
+      "django__django-11728": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 361849.0,
+        "repair_sec": 246.842271,
+        "overhead_tokens": 39886.0,
+        "overhead_sec": 37.825068,
+        "tokens": 401735.0,
+        "sec": 284.667339
+      },
+      "django__django-12406": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2000373.0,
+        "repair_sec": 770.583207,
+        "overhead_tokens": 59448.0,
+        "overhead_sec": 25.37137,
+        "tokens": 2059821.0,
+        "sec": 795.954577
+      },
+      "django__django-12708": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 666601.0,
+        "repair_sec": 588.830625,
+        "overhead_tokens": 31043.0,
+        "overhead_sec": 22.592777,
+        "tokens": 697644.0,
+        "sec": 611.423402
+      },
+      "django__django-13023": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 195498.0,
+        "repair_sec": 204.189446,
+        "overhead_tokens": 9195.0,
+        "overhead_sec": 20.926929,
+        "tokens": 204693.0,
+        "sec": 225.116375
+      },
+      "django__django-13028": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 60442.0,
+        "repair_sec": 44.502587,
+        "overhead_tokens": 6873.0,
+        "overhead_sec": 24.21973,
+        "tokens": 67315.0,
+        "sec": 68.722317
+      },
+      "django__django-13033": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 541778.0,
+        "repair_sec": 208.050466,
+        "overhead_tokens": 220136.0,
+        "overhead_sec": 58.880991,
+        "tokens": 761914.0,
+        "sec": 266.931457
+      },
+      "django__django-13449": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 4338791.0,
+        "repair_sec": 1805.563818,
+        "overhead_tokens": 191251.0,
+        "overhead_sec": 65.945035,
+        "tokens": 4530042.0,
+        "sec": 1871.508853
+      },
+      "django__django-13551": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 229152.0,
+        "repair_sec": 123.016981,
+        "overhead_tokens": 4078.0,
+        "overhead_sec": 19.408515,
+        "tokens": 233230.0,
+        "sec": 142.425496
+      },
+      "django__django-13837": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 52281.0,
+        "repair_sec": 111.353929,
+        "overhead_tokens": 10912.0,
+        "overhead_sec": 21.135449,
+        "tokens": 63193.0,
+        "sec": 132.489378
+      },
+      "django__django-14140": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 314473.0,
+        "repair_sec": 101.168381,
+        "overhead_tokens": 26318.0,
+        "overhead_sec": 22.87452,
+        "tokens": 340791.0,
+        "sec": 124.042901
+      },
+      "django__django-14349": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1576255.0,
+        "repair_sec": 1141.282489,
+        "overhead_tokens": 62680.0,
+        "overhead_sec": 327.684277,
+        "tokens": 1638935.0,
+        "sec": 1468.966766
+      },
+      "django__django-14500": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 373895.0,
+        "repair_sec": 88.999517,
+        "overhead_tokens": 74980.0,
+        "overhead_sec": 30.385829,
+        "tokens": 448875.0,
+        "sec": 119.385346
+      },
+      "django__django-14787": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 128894.0,
+        "repair_sec": 80.037388,
+        "overhead_tokens": 6091.0,
+        "overhead_sec": 28.947958,
+        "tokens": 134985.0,
+        "sec": 108.985346
+      },
+      "django__django-15098": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 225771.0,
+        "repair_sec": 123.127731,
+        "overhead_tokens": 158308.0,
+        "overhead_sec": 42.874582,
+        "tokens": 384079.0,
+        "sec": 166.002313
+      },
+      "django__django-15104": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 45439.0,
+        "repair_sec": 73.882318,
+        "overhead_tokens": 13800.0,
+        "overhead_sec": 57.422619,
+        "tokens": 59239.0,
+        "sec": 131.304937
+      },
+      "django__django-15161": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2489765.0,
+        "repair_sec": 737.870495,
+        "overhead_tokens": 20108.0,
+        "overhead_sec": 63.426544,
+        "tokens": 2509873.0,
+        "sec": 801.297039
+      },
+      "django__django-15252": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 163916.0,
+        "repair_sec": 147.931313,
+        "overhead_tokens": 12909.0,
+        "overhead_sec": 19.864022,
+        "tokens": 176825.0,
+        "sec": 167.795335
+      },
+      "django__django-15569": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1407861.0,
+        "repair_sec": 252.323363,
+        "overhead_tokens": 55644.0,
+        "overhead_sec": 25.501327,
+        "tokens": 1463505.0,
+        "sec": 277.82469
+      },
+      "django__django-15851": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 395113.0,
+        "repair_sec": 137.374043,
+        "overhead_tokens": 50692.0,
+        "overhead_sec": 24.366439,
+        "tokens": 445805.0,
+        "sec": 161.740482
+      },
+      "django__django-15863": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 171450.0,
+        "repair_sec": 50.917966,
+        "overhead_tokens": 13440.0,
+        "overhead_sec": 26.782781,
+        "tokens": 184890.0,
+        "sec": 77.700747
+      },
+      "django__django-15957": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1710259.0,
+        "repair_sec": 600.917753,
+        "overhead_tokens": 42000.0,
+        "overhead_sec": 24.407235,
+        "tokens": 1752259.0,
+        "sec": 625.324988
+      },
+      "django__django-16256": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1190673.0,
+        "repair_sec": 678.088185,
+        "overhead_tokens": 36999.0,
+        "overhead_sec": 29.865808,
+        "tokens": 1227672.0,
+        "sec": 707.953993
+      },
+      "django__django-16642": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120544.0,
+        "repair_sec": 56.562511,
+        "overhead_tokens": 42573.0,
+        "overhead_sec": 41.697606,
+        "tokens": 163117.0,
+        "sec": 98.26011700000001
+      },
+      "django__django-16819": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2758733.0,
+        "repair_sec": 1035.612094,
+        "overhead_tokens": 35556.0,
+        "overhead_sec": 24.133019,
+        "tokens": 2794289.0,
+        "sec": 1059.7451130000002
+      },
+      "django__django-16899": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 133396.0,
+        "repair_sec": 396.056789,
+        "overhead_tokens": 42719.0,
+        "overhead_sec": 24.552851,
+        "tokens": 176115.0,
+        "sec": 420.60963999999996
+      },
+      "matplotlib__matplotlib-23476": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3935494.0,
+        "repair_sec": 1421.959106,
+        "overhead_tokens": 5944425.0,
+        "overhead_sec": 607.221557,
+        "tokens": 9879919.0,
+        "sec": 2029.180663
+      },
+      "pydata__xarray-6938": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2070662.0,
+        "repair_sec": 708.445003,
+        "overhead_tokens": 83777.0,
+        "overhead_sec": 41.704587,
+        "tokens": 2154439.0,
+        "sec": 750.14959
+      },
+      "pylint-dev__pylint-6386": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2123772.0,
+        "repair_sec": 688.493509,
+        "overhead_tokens": 49210.0,
+        "overhead_sec": 24.788766,
+        "tokens": 2172982.0,
+        "sec": 713.282275
+      },
+      "pytest-dev__pytest-5262": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120562.0,
+        "repair_sec": 80.679928,
+        "overhead_tokens": 20983.0,
+        "overhead_sec": 15.343419,
+        "tokens": 141545.0,
+        "sec": 96.023347
+      },
+      "pytest-dev__pytest-7205": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 197110.0,
+        "repair_sec": 162.110316,
+        "overhead_tokens": 15787.0,
+        "overhead_sec": 11.90857,
+        "tokens": 212897.0,
+        "sec": 174.018886
+      },
+      "pytest-dev__pytest-7982": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 39522.0,
+        "repair_sec": 144.352808,
+        "overhead_tokens": 31093.0,
+        "overhead_sec": 39.368219,
+        "tokens": 70615.0,
+        "sec": 183.72102700000002
+      },
+      "pytest-dev__pytest-8399": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 131562.0,
+        "repair_sec": 93.845373,
+        "overhead_tokens": 34786.0,
+        "overhead_sec": 15.875301,
+        "tokens": 166348.0,
+        "sec": 109.720674
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 145941.0,
+        "repair_sec": 47.154698,
+        "overhead_tokens": 18958.0,
+        "overhead_sec": 22.446909,
+        "tokens": 164899.0,
+        "sec": 69.601607
+      },
+      "scikit-learn__scikit-learn-14053": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 154444.0,
+        "repair_sec": 61.880701,
+        "overhead_tokens": 34957.0,
+        "overhead_sec": 92.779256,
+        "tokens": 189401.0,
+        "sec": 154.65995700000002
+      },
+      "sphinx-doc__sphinx-7440": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 142390.0,
+        "repair_sec": 41.049583,
+        "overhead_tokens": 49660.0,
+        "overhead_sec": 40.705575,
+        "tokens": 192050.0,
+        "sec": 81.755158
+      },
+      "sphinx-doc__sphinx-8035": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 4096085.0,
+        "repair_sec": 1137.590705,
+        "overhead_tokens": 15808.0,
+        "overhead_sec": 13.164525,
+        "tokens": 4111893.0,
+        "sec": 1150.75523
+      },
+      "sphinx-doc__sphinx-9602": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3521052.0,
+        "repair_sec": 701.99979,
+        "overhead_tokens": 38002.0,
+        "overhead_sec": 25.656166,
+        "tokens": 3559054.0,
+        "sec": 727.655956
+      },
+      "sympy__sympy-12419": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 813296.0,
+        "repair_sec": 255.696015,
+        "overhead_tokens": 39007.0,
+        "overhead_sec": 23.809688,
+        "tokens": 852303.0,
+        "sec": 279.505703
+      },
+      "sympy__sympy-13852": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 138220.0,
+        "repair_sec": 443.529467,
+        "overhead_tokens": 36642.0,
+        "overhead_sec": 15.938978,
+        "tokens": 174862.0,
+        "sec": 459.46844500000003
+      },
+      "sympy__sympy-15345": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 602031.0,
+        "repair_sec": 303.704439,
+        "overhead_tokens": 95527.0,
+        "overhead_sec": 33.328015,
+        "tokens": 697558.0,
+        "sec": 337.032454
+      },
+      "sympy__sympy-16792": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2548184.0,
+        "repair_sec": 380.740432,
+        "overhead_tokens": 125664.0,
+        "overhead_sec": 25.802023,
+        "tokens": 2673848.0,
+        "sec": 406.542455
+      },
+      "sympy__sympy-17655": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2523471.0,
+        "repair_sec": 998.944762,
+        "overhead_tokens": 42181.0,
+        "overhead_sec": 27.685313,
+        "tokens": 2565652.0,
+        "sec": 1026.630075
+      },
+      "sympy__sympy-19040": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 832536.0,
+        "repair_sec": 285.375912,
+        "overhead_tokens": 72390.0,
+        "overhead_sec": 23.144538,
+        "tokens": 904926.0,
+        "sec": 308.52045000000004
+      },
+      "sympy__sympy-21612": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 149103.0,
+        "repair_sec": 105.925915,
+        "overhead_tokens": 75748.0,
+        "overhead_sec": 75.344858,
+        "tokens": 224851.0,
+        "sec": 181.27077300000002
+      },
+      "sympy__sympy-24066": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 162211.0,
+        "repair_sec": 467.852987,
+        "overhead_tokens": 40397.0,
+        "overhead_sec": 54.316011,
+        "tokens": 202608.0,
+        "sec": 522.168998
+      },
+      "sympy__sympy-24661": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 126807.0,
+        "repair_sec": 95.043132,
+        "overhead_tokens": 34158.0,
+        "overhead_sec": 30.347419,
+        "tokens": 160965.0,
+        "sec": 125.390551
+      }
+    },
+    "Laya with report": {
+      "astropy__astropy-13977": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1476124.0,
+        "repair_sec": 1802.342335,
+        "overhead_tokens": 43656.0,
+        "overhead_sec": 22.411194000000002,
+        "tokens": 1519780.0,
+        "sec": 1824.753529
+      },
+      "django__django-11138": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2523997.0,
+        "repair_sec": 1805.398326,
+        "overhead_tokens": 13677.0,
+        "overhead_sec": 55.956571,
+        "tokens": 2537674.0,
+        "sec": 1861.354897
+      },
+      "django__django-11206": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 112318.0,
+        "repair_sec": 192.28197,
+        "overhead_tokens": 10554.0,
+        "overhead_sec": 42.26263,
+        "tokens": 122872.0,
+        "sec": 234.5446
+      },
+      "django__django-11211": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 8968139.0,
+        "repair_sec": 1805.348821,
+        "overhead_tokens": 22373.0,
+        "overhead_sec": 31.326961999999998,
+        "tokens": 8990512.0,
+        "sec": 1836.6757830000001
+      },
+      "django__django-11728": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 361849.0,
+        "repair_sec": 246.842271,
+        "overhead_tokens": 39886.0,
+        "overhead_sec": 37.825068,
+        "tokens": 401735.0,
+        "sec": 284.667339
+      },
+      "django__django-12406": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2000373.0,
+        "repair_sec": 770.583207,
+        "overhead_tokens": 59696.0,
+        "overhead_sec": 25.40437,
+        "tokens": 2060069.0,
+        "sec": 795.987577
+      },
+      "django__django-12708": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1369149.0,
+        "repair_sec": 444.823951,
+        "overhead_tokens": 31283.0,
+        "overhead_sec": 22.643777,
+        "tokens": 1400432.0,
+        "sec": 467.467728
+      },
+      "django__django-13023": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 195498.0,
+        "repair_sec": 204.189446,
+        "overhead_tokens": 9390.0,
+        "overhead_sec": 20.961929,
+        "tokens": 204888.0,
+        "sec": 225.151375
+      },
+      "django__django-13028": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 60442.0,
+        "repair_sec": 44.502587,
+        "overhead_tokens": 7180.0,
+        "overhead_sec": 24.267729999999997,
+        "tokens": 67622.0,
+        "sec": 68.77031699999999
+      },
+      "django__django-13033": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1084425.0,
+        "repair_sec": 441.128886,
+        "overhead_tokens": 220337.0,
+        "overhead_sec": 58.912991,
+        "tokens": 1304762.0,
+        "sec": 500.041877
+      },
+      "django__django-13449": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 1295462.0,
+        "repair_sec": 278.193166,
+        "overhead_tokens": 191487.0,
+        "overhead_sec": 65.972035,
+        "tokens": 1486949.0,
+        "sec": 344.165201
+      },
+      "django__django-13551": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1038512.0,
+        "repair_sec": 520.675687,
+        "overhead_tokens": 4327.0,
+        "overhead_sec": 19.442515,
+        "tokens": 1042839.0,
+        "sec": 540.118202
+      },
+      "django__django-13837": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 52281.0,
+        "repair_sec": 111.353929,
+        "overhead_tokens": 11143.0,
+        "overhead_sec": 21.206449000000003,
+        "tokens": 63424.0,
+        "sec": 132.560378
+      },
+      "django__django-14140": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1346051.0,
+        "repair_sec": 317.222515,
+        "overhead_tokens": 26520.0,
+        "overhead_sec": 22.91452,
+        "tokens": 1372571.0,
+        "sec": 340.13703499999997
+      },
+      "django__django-14349": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 82728.0,
+        "repair_sec": 74.895361,
+        "overhead_tokens": 62893.0,
+        "overhead_sec": 327.711277,
+        "tokens": 145621.0,
+        "sec": 402.606638
+      },
+      "django__django-14500": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 373895.0,
+        "repair_sec": 88.999517,
+        "overhead_tokens": 75240.0,
+        "overhead_sec": 30.430829000000003,
+        "tokens": 449135.0,
+        "sec": 119.430346
+      },
+      "django__django-14787": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 128894.0,
+        "repair_sec": 80.037388,
+        "overhead_tokens": 6283.0,
+        "overhead_sec": 29.191958,
+        "tokens": 135177.0,
+        "sec": 109.229346
+      },
+      "django__django-15098": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 225771.0,
+        "repair_sec": 123.127731,
+        "overhead_tokens": 158542.0,
+        "overhead_sec": 42.952582,
+        "tokens": 384313.0,
+        "sec": 166.080313
+      },
+      "django__django-15104": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 45439.0,
+        "repair_sec": 73.882318,
+        "overhead_tokens": 14007.0,
+        "overhead_sec": 57.481618999999995,
+        "tokens": 59446.0,
+        "sec": 131.363937
+      },
+      "django__django-15161": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 405561.0,
+        "repair_sec": 89.597542,
+        "overhead_tokens": 20335.0,
+        "overhead_sec": 63.452544,
+        "tokens": 425896.0,
+        "sec": 153.05008600000002
+      },
+      "django__django-15252": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 163916.0,
+        "repair_sec": 147.931313,
+        "overhead_tokens": 13130.0,
+        "overhead_sec": 19.899022,
+        "tokens": 177046.0,
+        "sec": 167.830335
+      },
+      "django__django-15569": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 207480.0,
+        "repair_sec": 53.822341,
+        "overhead_tokens": 55851.0,
+        "overhead_sec": 25.538327,
+        "tokens": 263331.0,
+        "sec": 79.360668
+      },
+      "django__django-15851": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 957100.0,
+        "repair_sec": 655.58531,
+        "overhead_tokens": 50916.0,
+        "overhead_sec": 24.395439,
+        "tokens": 1008016.0,
+        "sec": 679.9807490000001
+      },
+      "django__django-15863": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 171450.0,
+        "repair_sec": 50.917966,
+        "overhead_tokens": 13648.0,
+        "overhead_sec": 26.811781,
+        "tokens": 185098.0,
+        "sec": 77.729747
+      },
+      "django__django-15957": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1710259.0,
+        "repair_sec": 600.917753,
+        "overhead_tokens": 42264.0,
+        "overhead_sec": 24.437235,
+        "tokens": 1752523.0,
+        "sec": 625.3549879999999
+      },
+      "django__django-16256": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1190673.0,
+        "repair_sec": 678.088185,
+        "overhead_tokens": 37256.0,
+        "overhead_sec": 29.894808,
+        "tokens": 1227929.0,
+        "sec": 707.982993
+      },
+      "django__django-16642": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120544.0,
+        "repair_sec": 56.562511,
+        "overhead_tokens": 42891.0,
+        "overhead_sec": 41.727606,
+        "tokens": 163435.0,
+        "sec": 98.29011700000001
+      },
+      "django__django-16819": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 286202.0,
+        "repair_sec": 437.119064,
+        "overhead_tokens": 35784.0,
+        "overhead_sec": 24.166019000000002,
+        "tokens": 321986.0,
+        "sec": 461.285083
+      },
+      "django__django-16899": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 592781.0,
+        "repair_sec": 185.838531,
+        "overhead_tokens": 42964.0,
+        "overhead_sec": 24.583851,
+        "tokens": 635745.0,
+        "sec": 210.422382
+      },
+      "matplotlib__matplotlib-23476": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3935494.0,
+        "repair_sec": 1421.959106,
+        "overhead_tokens": 5944425.0,
+        "overhead_sec": 607.221557,
+        "tokens": 9879919.0,
+        "sec": 2029.180663
+      },
+      "pydata__xarray-6938": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2070662.0,
+        "repair_sec": 708.445003,
+        "overhead_tokens": 83777.0,
+        "overhead_sec": 41.704587,
+        "tokens": 2154439.0,
+        "sec": 750.14959
+      },
+      "pylint-dev__pylint-6386": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2123772.0,
+        "repair_sec": 688.493509,
+        "overhead_tokens": 49431.0,
+        "overhead_sec": 25.065766,
+        "tokens": 2173203.0,
+        "sec": 713.5592750000001
+      },
+      "pytest-dev__pytest-5262": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120562.0,
+        "repair_sec": 80.679928,
+        "overhead_tokens": 21195.0,
+        "overhead_sec": 15.381419000000001,
+        "tokens": 141757.0,
+        "sec": 96.06134700000001
+      },
+      "pytest-dev__pytest-7205": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 197110.0,
+        "repair_sec": 162.110316,
+        "overhead_tokens": 16024.0,
+        "overhead_sec": 11.94057,
+        "tokens": 213134.0,
+        "sec": 174.05088600000002
+      },
+      "pytest-dev__pytest-7982": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2677366.0,
+        "repair_sec": 588.633839,
+        "overhead_tokens": 31268.0,
+        "overhead_sec": 39.402219,
+        "tokens": 2708634.0,
+        "sec": 628.0360579999999
+      },
+      "pytest-dev__pytest-8399": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3009018.0,
+        "repair_sec": 421.638234,
+        "overhead_tokens": 35029.0,
+        "overhead_sec": 15.918301,
+        "tokens": 3044047.0,
+        "sec": 437.556535
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 145941.0,
+        "repair_sec": 47.154698,
+        "overhead_tokens": 19170.0,
+        "overhead_sec": 22.475909,
+        "tokens": 165111.0,
+        "sec": 69.630607
+      },
+      "scikit-learn__scikit-learn-14053": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 154444.0,
+        "repair_sec": 61.880701,
+        "overhead_tokens": 35261.0,
+        "overhead_sec": 92.809256,
+        "tokens": 189705.0,
+        "sec": 154.689957
+      },
+      "sphinx-doc__sphinx-7440": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 142390.0,
+        "repair_sec": 41.049583,
+        "overhead_tokens": 49871.0,
+        "overhead_sec": 40.737575,
+        "tokens": 192261.0,
+        "sec": 81.787158
+      },
+      "sphinx-doc__sphinx-8035": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 366293.0,
+        "repair_sec": 90.665515,
+        "overhead_tokens": 16035.0,
+        "overhead_sec": 13.194524999999999,
+        "tokens": 382328.0,
+        "sec": 103.86004
+      },
+      "sphinx-doc__sphinx-9602": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 207760.0,
+        "repair_sec": 92.327564,
+        "overhead_tokens": 38288.0,
+        "overhead_sec": 25.700166,
+        "tokens": 246048.0,
+        "sec": 118.02772999999999
+      },
+      "sympy__sympy-12419": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 813296.0,
+        "repair_sec": 255.696015,
+        "overhead_tokens": 39007.0,
+        "overhead_sec": 23.809688,
+        "tokens": 852303.0,
+        "sec": 279.505703
+      },
+      "sympy__sympy-13852": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1058206.0,
+        "repair_sec": 311.468401,
+        "overhead_tokens": 36896.0,
+        "overhead_sec": 15.969978000000001,
+        "tokens": 1095102.0,
+        "sec": 327.438379
+      },
+      "sympy__sympy-15345": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 572450.0,
+        "repair_sec": 168.153773,
+        "overhead_tokens": 95744.0,
+        "overhead_sec": 33.356015,
+        "tokens": 668194.0,
+        "sec": 201.50978800000001
+      },
+      "sympy__sympy-16792": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 663153.0,
+        "repair_sec": 128.06893,
+        "overhead_tokens": 125908.0,
+        "overhead_sec": 25.843023,
+        "tokens": 789061.0,
+        "sec": 153.91195299999998
+      },
+      "sympy__sympy-17655": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2523471.0,
+        "repair_sec": 998.944762,
+        "overhead_tokens": 42181.0,
+        "overhead_sec": 27.685313,
+        "tokens": 2565652.0,
+        "sec": 1026.630075
+      },
+      "sympy__sympy-19040": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 832536.0,
+        "repair_sec": 285.375912,
+        "overhead_tokens": 72610.0,
+        "overhead_sec": 23.182538,
+        "tokens": 905146.0,
+        "sec": 308.55845000000005
+      },
+      "sympy__sympy-21612": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 149103.0,
+        "repair_sec": 105.925915,
+        "overhead_tokens": 75748.0,
+        "overhead_sec": 75.344858,
+        "tokens": 224851.0,
+        "sec": 181.27077300000002
+      },
+      "sympy__sympy-24066": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 162211.0,
+        "repair_sec": 467.852987,
+        "overhead_tokens": 40609.0,
+        "overhead_sec": 54.34201100000001,
+        "tokens": 202820.0,
+        "sec": 522.1949979999999
+      },
+      "sympy__sympy-24661": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 126807.0,
+        "repair_sec": 95.043132,
+        "overhead_tokens": 34393.0,
+        "overhead_sec": 30.390418999999998,
+        "tokens": 161200.0,
+        "sec": 125.433551
+      }
+    },
+    "Laya, issue only (ablation)": {
+      "astropy__astropy-13977": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1476124.0,
+        "repair_sec": 1802.342335,
+        "overhead_tokens": 882,
+        "overhead_sec": 0.061,
+        "tokens": 1477006.0,
+        "sec": 1802.403335
+      },
+      "django__django-11138": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 931560.0,
+        "repair_sec": 252.336561,
+        "overhead_tokens": 965,
+        "overhead_sec": 0.062,
+        "tokens": 932525.0,
+        "sec": 252.398561
+      },
+      "django__django-11206": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 112318.0,
+        "repair_sec": 192.28197,
+        "overhead_tokens": 262,
+        "overhead_sec": 0.029,
+        "tokens": 112580.0,
+        "sec": 192.31097
+      },
+      "django__django-11211": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 8968139.0,
+        "repair_sec": 1805.348821,
+        "overhead_tokens": 380,
+        "overhead_sec": 0.033,
+        "tokens": 8968519.0,
+        "sec": 1805.381821
+      },
+      "django__django-11728": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 361849.0,
+        "repair_sec": 246.842271,
+        "overhead_tokens": 217,
+        "overhead_sec": 0.031,
+        "tokens": 362066.0,
+        "sec": 246.87327100000002
+      },
+      "django__django-12406": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2000373.0,
+        "repair_sec": 770.583207,
+        "overhead_tokens": 432,
+        "overhead_sec": 0.031,
+        "tokens": 2000805.0,
+        "sec": 770.614207
+      },
+      "django__django-12708": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 666601.0,
+        "repair_sec": 588.830625,
+        "overhead_tokens": 338,
+        "overhead_sec": 0.048,
+        "tokens": 666939.0,
+        "sec": 588.878625
+      },
+      "django__django-13023": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 195498.0,
+        "repair_sec": 204.189446,
+        "overhead_tokens": 211,
+        "overhead_sec": 0.042,
+        "tokens": 195709.0,
+        "sec": 204.231446
+      },
+      "django__django-13028": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1393991.0,
+        "repair_sec": 600.213215,
+        "overhead_tokens": 838,
+        "overhead_sec": 0.079,
+        "tokens": 1394829.0,
+        "sec": 600.2922149999999
+      },
+      "django__django-13033": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1084425.0,
+        "repair_sec": 441.128886,
+        "overhead_tokens": 1004,
+        "overhead_sec": 0.06,
+        "tokens": 1085429.0,
+        "sec": 441.188886
+      },
+      "django__django-13449": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 4338791.0,
+        "repair_sec": 1805.563818,
+        "overhead_tokens": 837,
+        "overhead_sec": 0.064,
+        "tokens": 4339628.0,
+        "sec": 1805.6278180000002
+      },
+      "django__django-13551": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1038512.0,
+        "repair_sec": 520.675687,
+        "overhead_tokens": 229,
+        "overhead_sec": 0.069,
+        "tokens": 1038741.0,
+        "sec": 520.744687
+      },
+      "django__django-13837": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 52281.0,
+        "repair_sec": 111.353929,
+        "overhead_tokens": 489,
+        "overhead_sec": 0.045,
+        "tokens": 52770.0,
+        "sec": 111.398929
+      },
+      "django__django-14140": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1346051.0,
+        "repair_sec": 317.222515,
+        "overhead_tokens": 424,
+        "overhead_sec": 0.032,
+        "tokens": 1346475.0,
+        "sec": 317.25451499999997
+      },
+      "django__django-14349": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1576255.0,
+        "repair_sec": 1141.282489,
+        "overhead_tokens": 1024,
+        "overhead_sec": 0.059,
+        "tokens": 1577279.0,
+        "sec": 1141.341489
+      },
+      "django__django-14500": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1115407.0,
+        "repair_sec": 433.245703,
+        "overhead_tokens": 156,
+        "overhead_sec": 0.028,
+        "tokens": 1115563.0,
+        "sec": 433.273703
+      },
+      "django__django-14787": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 128894.0,
+        "repair_sec": 80.037388,
+        "overhead_tokens": 342,
+        "overhead_sec": 0.05,
+        "tokens": 129236.0,
+        "sec": 80.087388
+      },
+      "django__django-15098": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3453199.0,
+        "repair_sec": 1321.563975,
+        "overhead_tokens": 918,
+        "overhead_sec": 0.191,
+        "tokens": 3454117.0,
+        "sec": 1321.754975
+      },
+      "django__django-15104": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2804682.0,
+        "repair_sec": 955.49256,
+        "overhead_tokens": 775,
+        "overhead_sec": 0.076,
+        "tokens": 2805457.0,
+        "sec": 955.56856
+      },
+      "django__django-15161": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 405561.0,
+        "repair_sec": 89.597542,
+        "overhead_tokens": 204,
+        "overhead_sec": 0.029,
+        "tokens": 405765.0,
+        "sec": 89.626542
+      },
+      "django__django-15252": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 163916.0,
+        "repair_sec": 147.931313,
+        "overhead_tokens": 942,
+        "overhead_sec": 0.06,
+        "tokens": 164858.0,
+        "sec": 147.991313
+      },
+      "django__django-15569": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1407861.0,
+        "repair_sec": 252.323363,
+        "overhead_tokens": 276,
+        "overhead_sec": 0.032,
+        "tokens": 1408137.0,
+        "sec": 252.355363
+      },
+      "django__django-15851": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 957100.0,
+        "repair_sec": 655.58531,
+        "overhead_tokens": 261,
+        "overhead_sec": 0.031,
+        "tokens": 957361.0,
+        "sec": 655.61631
+      },
+      "django__django-15863": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 534708.0,
+        "repair_sec": 310.469598,
+        "overhead_tokens": 319,
+        "overhead_sec": 0.034,
+        "tokens": 535027.0,
+        "sec": 310.503598
+      },
+      "django__django-15957": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3481845.0,
+        "repair_sec": 577.795276,
+        "overhead_tokens": 298,
+        "overhead_sec": 0.031,
+        "tokens": 3482143.0,
+        "sec": 577.8262759999999
+      },
+      "django__django-16256": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2450493.0,
+        "repair_sec": 360.178969,
+        "overhead_tokens": 836,
+        "overhead_sec": 0.06,
+        "tokens": 2451329.0,
+        "sec": 360.238969
+      },
+      "django__django-16642": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120544.0,
+        "repair_sec": 56.562511,
+        "overhead_tokens": 168,
+        "overhead_sec": 0.054,
+        "tokens": 120712.0,
+        "sec": 56.616511
+      },
+      "django__django-16819": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2758733.0,
+        "repair_sec": 1035.612094,
+        "overhead_tokens": 113,
+        "overhead_sec": 0.037,
+        "tokens": 2758846.0,
+        "sec": 1035.649094
+      },
+      "django__django-16899": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 592781.0,
+        "repair_sec": 185.838531,
+        "overhead_tokens": 280,
+        "overhead_sec": 0.041,
+        "tokens": 593061.0,
+        "sec": 185.879531
+      },
+      "matplotlib__matplotlib-23476": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3935494.0,
+        "repair_sec": 1421.959106,
+        "overhead_tokens": 779,
+        "overhead_sec": 0.06,
+        "tokens": 3936273.0,
+        "sec": 1422.019106
+      },
+      "pydata__xarray-6938": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 419595.0,
+        "repair_sec": 434.515987,
+        "overhead_tokens": 789,
+        "overhead_sec": 0.06,
+        "tokens": 420384.0,
+        "sec": 434.575987
+      },
+      "pylint-dev__pylint-6386": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 355018.0,
+        "repair_sec": 170.043047,
+        "overhead_tokens": 412,
+        "overhead_sec": 0.047,
+        "tokens": 355430.0,
+        "sec": 170.090047
+      },
+      "pytest-dev__pytest-5262": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1627559.0,
+        "repair_sec": 425.990351,
+        "overhead_tokens": 868,
+        "overhead_sec": 0.092,
+        "tokens": 1628427.0,
+        "sec": 426.08235099999996
+      },
+      "pytest-dev__pytest-7205": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 197110.0,
+        "repair_sec": 162.110316,
+        "overhead_tokens": 819,
+        "overhead_sec": 0.07,
+        "tokens": 197929.0,
+        "sec": 162.180316
+      },
+      "pytest-dev__pytest-7982": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2677366.0,
+        "repair_sec": 588.633839,
+        "overhead_tokens": 224,
+        "overhead_sec": 0.032,
+        "tokens": 2677590.0,
+        "sec": 588.665839
+      },
+      "pytest-dev__pytest-8399": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3009018.0,
+        "repair_sec": 421.638234,
+        "overhead_tokens": 453,
+        "overhead_sec": 0.035,
+        "tokens": 3009471.0,
+        "sec": 421.67323400000004
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 145941.0,
+        "repair_sec": 47.154698,
+        "overhead_tokens": 839,
+        "overhead_sec": 0.07300000000000001,
+        "tokens": 146780.0,
+        "sec": 47.227698000000004
+      },
+      "scikit-learn__scikit-learn-14053": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 154444.0,
+        "repair_sec": 61.880701,
+        "overhead_tokens": 890,
+        "overhead_sec": 0.064,
+        "tokens": 155334.0,
+        "sec": 61.944701
+      },
+      "sphinx-doc__sphinx-7440": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 142390.0,
+        "repair_sec": 41.049583,
+        "overhead_tokens": 472,
+        "overhead_sec": 0.033,
+        "tokens": 142862.0,
+        "sec": 41.082583
+      },
+      "sphinx-doc__sphinx-8035": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 366293.0,
+        "repair_sec": 90.665515,
+        "overhead_tokens": 281,
+        "overhead_sec": 0.033,
+        "tokens": 366574.0,
+        "sec": 90.698515
+      },
+      "sphinx-doc__sphinx-9602": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3521052.0,
+        "repair_sec": 701.99979,
+        "overhead_tokens": 887,
+        "overhead_sec": 0.10200000000000001,
+        "tokens": 3521939.0,
+        "sec": 702.1017899999999
+      },
+      "sympy__sympy-12419": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 547624.0,
+        "repair_sec": 210.583628,
+        "overhead_tokens": 874,
+        "overhead_sec": 0.08299999999999999,
+        "tokens": 548498.0,
+        "sec": 210.666628
+      },
+      "sympy__sympy-13852": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 138220.0,
+        "repair_sec": 443.529467,
+        "overhead_tokens": 969,
+        "overhead_sec": 1.116,
+        "tokens": 139189.0,
+        "sec": 444.645467
+      },
+      "sympy__sympy-15345": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 572450.0,
+        "repair_sec": 168.153773,
+        "overhead_tokens": 188,
+        "overhead_sec": 0.038,
+        "tokens": 572638.0,
+        "sec": 168.191773
+      },
+      "sympy__sympy-16792": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 663153.0,
+        "repair_sec": 128.06893,
+        "overhead_tokens": 875,
+        "overhead_sec": 0.064,
+        "tokens": 664028.0,
+        "sec": 128.13293
+      },
+      "sympy__sympy-17655": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 496399.0,
+        "repair_sec": 293.416842,
+        "overhead_tokens": 871,
+        "overhead_sec": 0.102,
+        "tokens": 497270.0,
+        "sec": 293.51884199999995
+      },
+      "sympy__sympy-19040": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 832536.0,
+        "repair_sec": 285.375912,
+        "overhead_tokens": 870,
+        "overhead_sec": 0.079,
+        "tokens": 833406.0,
+        "sec": 285.45491200000004
+      },
+      "sympy__sympy-21612": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 130655.0,
+        "repair_sec": 101.117238,
+        "overhead_tokens": 405,
+        "overhead_sec": 0.03,
+        "tokens": 131060.0,
+        "sec": 101.147238
+      },
+      "sympy__sympy-24066": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 162211.0,
+        "repair_sec": 467.852987,
+        "overhead_tokens": 311,
+        "overhead_sec": 0.038,
+        "tokens": 162522.0,
+        "sec": 467.890987
+      },
+      "sympy__sympy-24661": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 126807.0,
+        "repair_sec": 95.043132,
+        "overhead_tokens": 218,
+        "overhead_sec": 0.029,
+        "tokens": 127025.0,
+        "sec": 95.072132
+      }
+    },
+    "Token-oracle (bound)": {
+      "astropy__astropy-13977": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 404703.0,
+        "repair_sec": 430.484204,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 404703.0,
+        "sec": 430.484204,
+        "bound_uncertain": false
+      },
+      "django__django-11138": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 931560.0,
+        "repair_sec": 252.336561,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 931560.0,
+        "sec": 252.336561,
+        "bound_uncertain": false
+      },
+      "django__django-11206": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 112318.0,
+        "repair_sec": 192.28197,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 112318.0,
+        "sec": 192.28197,
+        "bound_uncertain": false
+      },
+      "django__django-11211": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2276898.0,
+        "repair_sec": 494.269552,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2276898.0,
+        "sec": 494.269552,
+        "bound_uncertain": false
+      },
+      "django__django-11728": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 361849.0,
+        "repair_sec": 246.842271,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 361849.0,
+        "sec": 246.842271,
+        "bound_uncertain": false
+      },
+      "django__django-12406": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2000373.0,
+        "repair_sec": 770.583207,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2000373.0,
+        "sec": 770.583207,
+        "bound_uncertain": false
+      },
+      "django__django-12708": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1369149.0,
+        "repair_sec": 444.823951,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1369149.0,
+        "sec": 444.823951,
+        "bound_uncertain": false
+      },
+      "django__django-13023": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 264745.0,
+        "repair_sec": 147.620649,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 264745.0,
+        "sec": 147.620649,
+        "bound_uncertain": false
+      },
+      "django__django-13028": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 60442.0,
+        "repair_sec": 44.502587,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 60442.0,
+        "sec": 44.502587,
+        "bound_uncertain": false
+      },
+      "django__django-13033": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 541778.0,
+        "repair_sec": 208.050466,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 541778.0,
+        "sec": 208.050466,
+        "bound_uncertain": false
+      },
+      "django__django-13449": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 1295462.0,
+        "repair_sec": 278.193166,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1295462.0,
+        "sec": 278.193166,
+        "bound_uncertain": false
+      },
+      "django__django-13551": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1038512.0,
+        "repair_sec": 520.675687,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1038512.0,
+        "sec": 520.675687,
+        "bound_uncertain": false
+      },
+      "django__django-13837": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 52281.0,
+        "repair_sec": 111.353929,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 52281.0,
+        "sec": 111.353929,
+        "bound_uncertain": false
+      },
+      "django__django-14140": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 314473.0,
+        "repair_sec": 101.168381,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 314473.0,
+        "sec": 101.168381,
+        "bound_uncertain": false
+      },
+      "django__django-14349": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 82728.0,
+        "repair_sec": 74.895361,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 82728.0,
+        "sec": 74.895361,
+        "bound_uncertain": false
+      },
+      "django__django-14500": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1115407.0,
+        "repair_sec": 433.245703,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1115407.0,
+        "sec": 433.245703,
+        "bound_uncertain": false
+      },
+      "django__django-14787": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 619158.0,
+        "repair_sec": 498.045713,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 619158.0,
+        "sec": 498.045713,
+        "bound_uncertain": false
+      },
+      "django__django-15098": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3453199.0,
+        "repair_sec": 1321.563975,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3453199.0,
+        "sec": 1321.563975,
+        "bound_uncertain": false
+      },
+      "django__django-15104": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 45439.0,
+        "repair_sec": 73.882318,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 45439.0,
+        "sec": 73.882318,
+        "bound_uncertain": false
+      },
+      "django__django-15161": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 405561.0,
+        "repair_sec": 89.597542,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 405561.0,
+        "sec": 89.597542,
+        "bound_uncertain": false
+      },
+      "django__django-15252": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 13442677.0,
+        "repair_sec": 1759.11612,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 13442677.0,
+        "sec": 1759.11612,
+        "bound_uncertain": false
+      },
+      "django__django-15569": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 207480.0,
+        "repair_sec": 53.822341,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 207480.0,
+        "sec": 53.822341,
+        "bound_uncertain": false
+      },
+      "django__django-15851": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 395113.0,
+        "repair_sec": 137.374043,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 395113.0,
+        "sec": 137.374043,
+        "bound_uncertain": false
+      },
+      "django__django-15863": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 534708.0,
+        "repair_sec": 310.469598,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 534708.0,
+        "sec": 310.469598,
+        "bound_uncertain": false
+      },
+      "django__django-15957": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3481845.0,
+        "repair_sec": 577.795276,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3481845.0,
+        "sec": 577.795276,
+        "bound_uncertain": false
+      },
+      "django__django-16256": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 1190673.0,
+        "repair_sec": 678.088185,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1190673.0,
+        "sec": 678.088185,
+        "bound_uncertain": false
+      },
+      "django__django-16642": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120544.0,
+        "repair_sec": 56.562511,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 120544.0,
+        "sec": 56.562511,
+        "bound_uncertain": false
+      },
+      "django__django-16819": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2758733.0,
+        "repair_sec": 1035.612094,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2758733.0,
+        "sec": 1035.612094,
+        "bound_uncertain": false
+      },
+      "django__django-16899": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 592781.0,
+        "repair_sec": 185.838531,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 592781.0,
+        "sec": 185.838531,
+        "bound_uncertain": false
+      },
+      "matplotlib__matplotlib-23476": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3935494.0,
+        "repair_sec": 1421.959106,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3935494.0,
+        "sec": 1421.959106,
+        "bound_uncertain": false
+      },
+      "pydata__xarray-6938": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 419595.0,
+        "repair_sec": 434.515987,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 419595.0,
+        "sec": 434.515987,
+        "bound_uncertain": false
+      },
+      "pylint-dev__pylint-6386": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2123772.0,
+        "repair_sec": 688.493509,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2123772.0,
+        "sec": 688.493509,
+        "bound_uncertain": false
+      },
+      "pytest-dev__pytest-5262": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120562.0,
+        "repair_sec": 80.679928,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 120562.0,
+        "sec": 80.679928,
+        "bound_uncertain": false
+      },
+      "pytest-dev__pytest-7205": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 197110.0,
+        "repair_sec": 162.110316,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 197110.0,
+        "sec": 162.110316,
+        "bound_uncertain": false
+      },
+      "pytest-dev__pytest-7982": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 39522.0,
+        "repair_sec": 144.352808,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 39522.0,
+        "sec": 144.352808,
+        "bound_uncertain": false
+      },
+      "pytest-dev__pytest-8399": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 131562.0,
+        "repair_sec": 93.845373,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 131562.0,
+        "sec": 93.845373,
+        "bound_uncertain": false
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 145941.0,
+        "repair_sec": 47.154698,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 145941.0,
+        "sec": 47.154698,
+        "bound_uncertain": false
+      },
+      "scikit-learn__scikit-learn-14053": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 154444.0,
+        "repair_sec": 61.880701,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 154444.0,
+        "sec": 61.880701,
+        "bound_uncertain": false
+      },
+      "sphinx-doc__sphinx-7440": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3572674.0,
+        "repair_sec": 757.415937,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3572674.0,
+        "sec": 757.415937,
+        "bound_uncertain": false
+      },
+      "sphinx-doc__sphinx-8035": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 4096085.0,
+        "repair_sec": 1137.590705,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 4096085.0,
+        "sec": 1137.590705,
+        "bound_uncertain": false
+      },
+      "sphinx-doc__sphinx-9602": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3521052.0,
+        "repair_sec": 701.99979,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3521052.0,
+        "sec": 701.99979,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-12419": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 547624.0,
+        "repair_sec": 210.583628,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 547624.0,
+        "sec": 210.583628,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-13852": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 138220.0,
+        "repair_sec": 443.529467,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 138220.0,
+        "sec": 443.529467,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-15345": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 572450.0,
+        "repair_sec": 168.153773,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 572450.0,
+        "sec": 168.153773,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-16792": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 663153.0,
+        "repair_sec": 128.06893,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 663153.0,
+        "sec": 128.06893,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-17655": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2523471.0,
+        "repair_sec": 998.944762,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2523471.0,
+        "sec": 998.944762,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-19040": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 832536.0,
+        "repair_sec": 285.375912,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 832536.0,
+        "sec": 285.375912,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-21612": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 149103.0,
+        "repair_sec": 105.925915,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 149103.0,
+        "sec": 105.925915,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-24066": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 162211.0,
+        "repair_sec": 467.852987,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 162211.0,
+        "sec": 467.852987,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-24661": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 126807.0,
+        "repair_sec": 95.043132,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 126807.0,
+        "sec": 95.043132,
+        "bound_uncertain": false
+      }
+    },
+    "Time-oracle (bound)": {
+      "astropy__astropy-13977": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 404703.0,
+        "repair_sec": 430.484204,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 404703.0,
+        "sec": 430.484204,
+        "bound_uncertain": false
+      },
+      "django__django-11138": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 931560.0,
+        "repair_sec": 252.336561,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 931560.0,
+        "sec": 252.336561,
+        "bound_uncertain": false
+      },
+      "django__django-11206": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 112318.0,
+        "repair_sec": 192.28197,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 112318.0,
+        "sec": 192.28197,
+        "bound_uncertain": false
+      },
+      "django__django-11211": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2276898.0,
+        "repair_sec": 494.269552,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2276898.0,
+        "sec": 494.269552,
+        "bound_uncertain": false
+      },
+      "django__django-11728": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 361849.0,
+        "repair_sec": 246.842271,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 361849.0,
+        "sec": 246.842271,
+        "bound_uncertain": false
+      },
+      "django__django-12406": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2000373.0,
+        "repair_sec": 770.583207,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2000373.0,
+        "sec": 770.583207,
+        "bound_uncertain": false
+      },
+      "django__django-12708": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1369149.0,
+        "repair_sec": 444.823951,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1369149.0,
+        "sec": 444.823951,
+        "bound_uncertain": false
+      },
+      "django__django-13023": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 264745.0,
+        "repair_sec": 147.620649,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 264745.0,
+        "sec": 147.620649,
+        "bound_uncertain": false
+      },
+      "django__django-13028": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 60442.0,
+        "repair_sec": 44.502587,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 60442.0,
+        "sec": 44.502587,
+        "bound_uncertain": false
+      },
+      "django__django-13033": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 541778.0,
+        "repair_sec": 208.050466,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 541778.0,
+        "sec": 208.050466,
+        "bound_uncertain": false
+      },
+      "django__django-13449": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 1295462.0,
+        "repair_sec": 278.193166,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1295462.0,
+        "sec": 278.193166,
+        "bound_uncertain": false
+      },
+      "django__django-13551": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1038512.0,
+        "repair_sec": 520.675687,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1038512.0,
+        "sec": 520.675687,
+        "bound_uncertain": false
+      },
+      "django__django-13837": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 52281.0,
+        "repair_sec": 111.353929,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 52281.0,
+        "sec": 111.353929,
+        "bound_uncertain": false
+      },
+      "django__django-14140": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 314473.0,
+        "repair_sec": 101.168381,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 314473.0,
+        "sec": 101.168381,
+        "bound_uncertain": false
+      },
+      "django__django-14349": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 82728.0,
+        "repair_sec": 74.895361,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 82728.0,
+        "sec": 74.895361,
+        "bound_uncertain": false
+      },
+      "django__django-14500": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 1115407.0,
+        "repair_sec": 433.245703,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1115407.0,
+        "sec": 433.245703,
+        "bound_uncertain": false
+      },
+      "django__django-14787": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 619158.0,
+        "repair_sec": 498.045713,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 619158.0,
+        "sec": 498.045713,
+        "bound_uncertain": false
+      },
+      "django__django-15098": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3453199.0,
+        "repair_sec": 1321.563975,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3453199.0,
+        "sec": 1321.563975,
+        "bound_uncertain": false
+      },
+      "django__django-15104": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 45439.0,
+        "repair_sec": 73.882318,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 45439.0,
+        "sec": 73.882318,
+        "bound_uncertain": false
+      },
+      "django__django-15161": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 405561.0,
+        "repair_sec": 89.597542,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 405561.0,
+        "sec": 89.597542,
+        "bound_uncertain": false
+      },
+      "django__django-15252": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 13442677.0,
+        "repair_sec": 1759.11612,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 13442677.0,
+        "sec": 1759.11612,
+        "bound_uncertain": false
+      },
+      "django__django-15569": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 207480.0,
+        "repair_sec": 53.822341,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 207480.0,
+        "sec": 53.822341,
+        "bound_uncertain": false
+      },
+      "django__django-15851": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 395113.0,
+        "repair_sec": 137.374043,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 395113.0,
+        "sec": 137.374043,
+        "bound_uncertain": false
+      },
+      "django__django-15863": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 534708.0,
+        "repair_sec": 310.469598,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 534708.0,
+        "sec": 310.469598,
+        "bound_uncertain": false
+      },
+      "django__django-15957": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3481845.0,
+        "repair_sec": 577.795276,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3481845.0,
+        "sec": 577.795276,
+        "bound_uncertain": false
+      },
+      "django__django-16256": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 2450493.0,
+        "repair_sec": 360.178969,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2450493.0,
+        "sec": 360.178969,
+        "bound_uncertain": false
+      },
+      "django__django-16642": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120544.0,
+        "repair_sec": 56.562511,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 120544.0,
+        "sec": 56.562511,
+        "bound_uncertain": false
+      },
+      "django__django-16819": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2758733.0,
+        "repair_sec": 1035.612094,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2758733.0,
+        "sec": 1035.612094,
+        "bound_uncertain": false
+      },
+      "django__django-16899": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 592781.0,
+        "repair_sec": 185.838531,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 592781.0,
+        "sec": 185.838531,
+        "bound_uncertain": false
+      },
+      "matplotlib__matplotlib-23476": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3935494.0,
+        "repair_sec": 1421.959106,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3935494.0,
+        "sec": 1421.959106,
+        "bound_uncertain": false
+      },
+      "pydata__xarray-6938": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 419595.0,
+        "repair_sec": 434.515987,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 419595.0,
+        "sec": 434.515987,
+        "bound_uncertain": false
+      },
+      "pylint-dev__pylint-6386": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2123772.0,
+        "repair_sec": 688.493509,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2123772.0,
+        "sec": 688.493509,
+        "bound_uncertain": false
+      },
+      "pytest-dev__pytest-5262": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 120562.0,
+        "repair_sec": 80.679928,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 120562.0,
+        "sec": 80.679928,
+        "bound_uncertain": false
+      },
+      "pytest-dev__pytest-7205": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 197110.0,
+        "repair_sec": 162.110316,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 197110.0,
+        "sec": 162.110316,
+        "bound_uncertain": false
+      },
+      "pytest-dev__pytest-7982": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 39522.0,
+        "repair_sec": 144.352808,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 39522.0,
+        "sec": 144.352808,
+        "bound_uncertain": false
+      },
+      "pytest-dev__pytest-8399": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 131562.0,
+        "repair_sec": 93.845373,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 131562.0,
+        "sec": 93.845373,
+        "bound_uncertain": false
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 145941.0,
+        "repair_sec": 47.154698,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 145941.0,
+        "sec": 47.154698,
+        "bound_uncertain": false
+      },
+      "scikit-learn__scikit-learn-14053": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 154444.0,
+        "repair_sec": 61.880701,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 154444.0,
+        "sec": 61.880701,
+        "bound_uncertain": false
+      },
+      "sphinx-doc__sphinx-7440": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3572674.0,
+        "repair_sec": 757.415937,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3572674.0,
+        "sec": 757.415937,
+        "bound_uncertain": false
+      },
+      "sphinx-doc__sphinx-8035": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 4096085.0,
+        "repair_sec": 1137.590705,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 4096085.0,
+        "sec": 1137.590705,
+        "bound_uncertain": false
+      },
+      "sphinx-doc__sphinx-9602": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 3521052.0,
+        "repair_sec": 701.99979,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 3521052.0,
+        "sec": 701.99979,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-12419": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 547624.0,
+        "repair_sec": 210.583628,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 547624.0,
+        "sec": 210.583628,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-13852": {
+        "model": "qwen3.8",
+        "solved": false,
+        "repair_tokens": 1058206.0,
+        "repair_sec": 311.468401,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 1058206.0,
+        "sec": 311.468401,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-15345": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 572450.0,
+        "repair_sec": 168.153773,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 572450.0,
+        "sec": 168.153773,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-16792": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 663153.0,
+        "repair_sec": 128.06893,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 663153.0,
+        "sec": 128.06893,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-17655": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 2523471.0,
+        "repair_sec": 998.944762,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 2523471.0,
+        "sec": 998.944762,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-19040": {
+        "model": "gemma-4",
+        "solved": false,
+        "repair_tokens": 832536.0,
+        "repair_sec": 285.375912,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 832536.0,
+        "sec": 285.375912,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-21612": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 149103.0,
+        "repair_sec": 105.925915,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 149103.0,
+        "sec": 105.925915,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-24066": {
+        "model": "qwen3.8",
+        "solved": true,
+        "repair_tokens": 652475.0,
+        "repair_sec": 303.706707,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 652475.0,
+        "sec": 303.706707,
+        "bound_uncertain": false
+      },
+      "sympy__sympy-24661": {
+        "model": "gemma-4",
+        "solved": true,
+        "repair_tokens": 126807.0,
+        "repair_sec": 95.043132,
+        "overhead_tokens": 0,
+        "overhead_sec": 0,
+        "tokens": 126807.0,
+        "sec": 95.043132,
+        "bound_uncertain": false
+      }
+    }
+  },
+  "fallbacks": {
+    "One-file rule": {
+      "django__django-11728": "invalid report: repository changed",
+      "matplotlib__matplotlib-23476": "invalid report: run status timeout",
+      "pydata__xarray-6938": "invalid report: repository changed",
+      "sympy__sympy-12419": "invalid report: repository changed",
+      "sympy__sympy-17655": "invalid report: repository changed",
+      "sympy__sympy-21612": "invalid report: repository changed"
+    },
+    "Laya with report": {
+      "django__django-11728": "Laya skipped, invalid report: repository changed",
+      "matplotlib__matplotlib-23476": "Laya skipped, invalid report: run status timeout",
+      "pydata__xarray-6938": "Laya skipped, invalid report: repository changed",
+      "sympy__sympy-12419": "Laya skipped, invalid report: repository changed",
+      "sympy__sympy-17655": "Laya skipped, invalid report: repository changed",
+      "sympy__sympy-21612": "Laya skipped, invalid report: repository changed"
+    },
+    "Laya, issue only (ablation)": {
+      "django__django-14349": "Laya failed: still truncated after shortening"
+    }
+  }
+}
