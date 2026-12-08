@@ -133,3 +133,37 @@ Results and oracle bounds: docs/pilot_results.md (made by scripts/pilot_results.
   - django__django-11728: 3 steps. Step 2 had 23 commands in one reply, plus tool output written by the model itself. It was rejected with "Please always provide EXACTLY ONE action", so none of it ran. Step 3 claimed a fix and submitted. No file changed.
   - Both are agent failures. Server, sandbox and exit codes were normal. Counted as unresolved, denominator 50 for each model (D8).
 - Scoring (92 evaluations: 44 + 47 + 1) not started. Waiting for the advisor's reply on the scoring environment until 7 Dec.
+
+## 2026-12-07: main scoring and policy comparison
+
+Scoring
+- Local SWE-bench 4.1.0, same settings as the pilot (--max_workers 1, --cache_level env, --clean false). Version, pin and dataset revision checked again before scoring. Ran for about 66 minutes in total.
+- Qwen (main-qwen38): 44 submitted, 38 resolved, 6 unresolved, 0 errors. 38/50.
+- Gemma (main-gemma4): 47 submitted, 19 resolved, 28 unresolved, 0 errors. 19/50.
+- Gemma cleaned (main-gemma4-d7, sympy__sympy-24066 only): resolved. It was also resolved in the raw run, so D7 cleaning changes no score. Gemma cleaned: 19/50.
+- Report files checked: submitted IDs equal the prediction IDs in all three runs. 0 errors, 0 empty patches among harness submissions, 0 unstopped containers. The 2 empty Gemma repair outputs (django__django-11728, sphinx-doc__sphinx-7440) were not submitted to the harness and count as unresolved (D8). No confirmed infrastructure failures, so no task is excluded (D12).
+
+Policy comparison
+- All five inputs (both run files, reports, both Laya decision files) matched the hashes recorded in this log before scoring.
+- First run stopped: "django__django-11728 finished but has no score". compare.py had no rule for a finished run with an empty patch. Fix: such a run counts as unresolved (D8) but only when the predicted_diff field exists and is empty. A missing field keeps the old behaviour. An empty patch scored as resolved stops the run with 3 new tests. A first version of the fix broke 3 existing tests because it treated a missing field as empty. It was reverted before the corrected version. 58 tests passed.
+- Run with PYTHONPATH=src from the repository root.
+- Totals include exploration and Laya overhead (compare.py, tokens = repair + overhead).
+- Results in docs/main_results.md and docs/main_results.json:
+  - Always Qwen 38/50, 101.15M tokens, 10.03 h.
+  - Always Gemma 19/50, 26.37M, 3.41 h.
+  - Laya with report 28/50, 58.87M (8.27M overhead), 6.15 h (0.70 h overhead). Against always Qwen: 3 only Laya, 13 only Qwen, McNemar p = 0.0213.
+  - Matched random 29/50, 71.10M, 5.94 h. Random 29/50. Laya issue only 29/50. One-file rule 28/50. Token and time oracles 41/50 (bounds).
+- Commit 03ccd4b.
+
+## 2026-12-08: supplementary analyses (post hoc)
+
+- Proposed after the main results were seen and recorded as a supplementary note in decisions.md (seed 2030). 
+- Direct paired comparisons of Laya with report: against matched random 4 vs 5 tasks only one solves, against Laya issue only 5 vs 6, against the one-file rule 4 vs 4. McNemar p = 1.0 in all three. All token and time differences have 95% bootstrap confidence intervals that include zero.
+- Matched random repeated 10,000 times, 32 tasks to Gemma per draw, no overhead:
+  - Resolved: Laya 28, draws mean 25.8 (22 to 30), tail probability 0.2085.
+  - Tokens: Laya 58.87M, draws mean 53.17M (39.35M to 68.54M), tail probability 0.7548.
+  - Time: Laya 6.15 h, draws mean 5.80 h (4.67 to 6.96), tail probability 0.7234.
+  - Share of draws with at least as many resolved and fewer tokens: 0.1533.
+- The single matched random draw in the main table (71.10M tokens) is above the 95% range of the repeated draws. Its token gap against Laya is not representative.
+- No statistically convincing advantage of Laya over random routing with the same model mix was shown under these conditions. One run per model, so run to run variation is not measured.
+- Results in docs/supplementary_results.md and .json. 62 tests passed. Commit 0d504c0.
