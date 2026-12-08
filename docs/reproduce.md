@@ -1,6 +1,6 @@
-# Reproducing the pilot
+# Reproducing the pilot and the main experiment
 
-Commands as used for the pilot. Paths assume ~/nir/loc2repair and ~/nir/stage-aware-routing.
+Commands as used for the pilot and the main experiment. Paths assume ~/nir/loc2repair and ~/nir/stage-aware-routing.
 Loc2Repair runs its commands from its own folder, so every path passed to it is absolute.
 Pinned dataset revision: 78f471bf655a3137b2e8a75af1501690ec009ec3.
 
@@ -228,11 +228,13 @@ cd ~/nir/stage-aware-routing
 python3 scripts/pilot_results.py     # writes docs/pilot_results.md
 ```
 
-## 5. Main experiment (in progress)
+## 6. Main experiment
+
+Every script here refuses to overwrite existing outputs. To reproduce next to the existing results, use new output paths.
 
 Same environment and safety settings as sections 1 to 4. New in the main experiment: a pre-run gate (D11), a run watchdog (D12) and exploration (D13).
 
-### 5a. Task selection (committed as docs/main_tasks.json)
+### 6a. Task selection (committed as docs/main_tasks.json)
 
 ```bash
 python3 scripts/select_pilot.py --seed 2027 --n 50 \
@@ -241,7 +243,7 @@ python3 scripts/select_pilot.py --seed 2027 --n 50 \
 cmp /tmp/main_check.json docs/main_tasks.json && echo "IDENTICAL"
 ```
 
-### 5b. Export and prepare
+### 6b. Export and prepare
 
 Same block as section 2, with data/main/exported_swebench_verified and data/main/protocol, the indices read from docs/main_tasks.json, and this check:
 
@@ -250,7 +252,7 @@ python3 scripts/check_pilot_export.py --tasks docs/main_tasks.json \
   --manifest $HOME/nir/stage-aware-routing/data/main/exported_swebench_verified/manifest.jsonl
 ```
 
-### 5c. Repair runs (one model per run, new folder each time)
+### 6c. Repair runs (one model per run, new folder each time)
 
 Before each run, the gate (D11) sends 3 short probes to the model and stops the run if any reply takes more than 10 s or is wrong. The run itself goes through the watchdog:
 
@@ -264,7 +266,7 @@ python3 scripts/supervise_run.py --out "$RUN/baseline.jsonl" --tasks docs/main_t
   --workers 1 --timeout 1800 --resume </dev/null
 ```
 
-### 5d. Exploration (D13)
+### 6d. Exploration (D13)
 
 ```bash
 python3 scripts/make_explore_tasks.py --tasks-in IN_TASKS.jsonl --tasks-out OUT_TASKS.jsonl
@@ -277,12 +279,130 @@ python3 scripts/supervise_run.py --out "$RUN/baseline.jsonl" --tasks TASK_LIST.j
 python3 scripts/extract_reports.py --run-dir "$RUN" --tasks OUT_TASKS.jsonl --dataset-root DATASET_ROOT --out reports.jsonl
 ```
 
-Only the smoke test on 1 pilot task has been run so far (run log, 28 Nov).
+Run on all 50 main tasks on 5 Dec: 44 valid reports (run log).
 
-### 5e. Tests
+### 6e. Laya decisions (ITMO VPN on)
+
+The script reads LAYA_URL and LAYA_API_KEY from the environment.
+
+```bash
+cd ~/nir/stage-aware-routing
+set -a; source .env; set +a
+unset github_token
+python3 scripts/run_laya_decisions.py --task-list docs/main_tasks.json \
+  --tasks data/main/explore/tasks.jsonl --reports data/main/explore/reports.jsonl \
+  --out-report data/main/explore/laya_report.jsonl --out-issue data/main/explore/laya_issue.jsonl </dev/null
+sha256sum data/main/explore/reports.jsonl data/main/explore/laya_report.jsonl data/main/explore/laya_issue.jsonl
+```
+
+Tasks without a valid report are skipped and fall back to Qwen. The hashes were recorded in the run log before scoring.
+
+### 6f. D7 cleaning
+
+```bash
+python3 scripts/clean_patches.py --run runs/main/qwen38/baseline_r2/baseline.jsonl \
+  --out data/main/scoring/qwen_d7.jsonl --removed data/main/scoring/qwen_d7_removed.json
+python3 scripts/clean_patches.py --run runs/main/gemma4/baseline_r2/baseline.jsonl \
+  --out data/main/scoring/gemma_d7.jsonl --removed data/main/scoring/gemma_d7_removed.json
+```
+
+Only Gemma sympy__sympy-24066 changed (D13a).
+
+### 6g. Scoring (VPN off, new terminal)
+
+Timeouts and empty patches from runs that finished normally are left out by build-harness-predictions and count as unresolved (D8). Harness errors or other infrastructure failures are investigated under D12 before any task is excluded. For a fresh reproduction, change H and D to new folders.
+
+```bash
+bash <<'BASH'
+set -eo pipefail
+source "$HOME/nir/loc2repair/.venv/bin/activate"
+set -u
+cd "$HOME/nir/stage-aware-routing"
+
+python3 -c "import importlib.metadata as m; v = m.version('swebench'); assert v == '4.1.0', v" </dev/null
+test "$(git -C "$HOME/nir/loc2repair" rev-parse HEAD </dev/null)" = "399b4dca53e6dc3e06c4531be3222dc7ec4d4d3f"
+test -z "$(git -C "$HOME/nir/loc2repair" status --porcelain --untracked-files=no </dev/null)"
+python3 - <<'PY'
+from huggingface_hub import HfApi
+expected = "78f471bf655a3137b2e8a75af1501690ec009ec3"
+actual = HfApi().dataset_info("SWE-bench/SWE-bench_Verified").sha
+if actual != expected:
+    raise SystemExit(f"STOP: Dataset revision mismatch: {actual}")
+print("Dataset revision verified.")
+PY
+
+H="$HOME/nir/stage-aware-routing/runs/main/harness"
+D="$HOME/nir/stage-aware-routing/data/main/scoring/gemma_d7_runs"
+test ! -e "$H" || { echo "STOP: $H exists, use a new folder"; exit 1; }
+test ! -e "$D" || { echo "STOP: $D exists, use a new folder"; exit 1; }
+mkdir -p "$H"
+
+loc2repair build-harness-predictions --runs-dir "$HOME/nir/stage-aware-routing/runs/main/qwen38/baseline_r2" \
+  --out "$H/qwen38.predictions.jsonl" --model-name-or-path qwen3.8 </dev/null
+loc2repair build-harness-predictions --runs-dir "$HOME/nir/stage-aware-routing/runs/main/gemma4/baseline_r2" \
+  --out "$H/gemma4.predictions.jsonl" --model-name-or-path gemma-4-26B-A4B-it </dev/null
+
+# The cleaned Gemma patch is scored on its own, from a one-task folder.
+D="$D" python3 - <<'PY'
+import json, os
+from pathlib import Path
+rows = [r for r in map(json.loads, open("data/main/scoring/gemma_d7.jsonl")) if r.get("d7_removed")]
+assert len(rows) == 1
+out = Path(os.environ["D"]) / rows[0]["instance_id"]
+out.mkdir(parents=True)
+with open(out / "result.json", "x") as f:
+    json.dump(rows[0], f)
+PY
+loc2repair build-harness-predictions --runs-dir "$D" \
+  --out "$H/gemma4_d7.predictions.jsonl" --model-name-or-path gemma-4-26B-A4B-it </dev/null
+
+ids=$(python3 -c "import json; print(' '.join(t['instance_id'] for t in json.load(open('docs/main_tasks.json'))['tasks']))" </dev/null)
+for id in $ids; do
+    img="swebench/sweb.eval.x86_64.${id//__/_1776_}:latest"
+    docker pull -q "$img" >/dev/null </dev/null
+    docker image inspect "$img" >/dev/null </dev/null
+done
+echo "All 50 required Docker images verified."
+
+cd "$H"
+for r in main-qwen38 main-gemma4 main-gemma4-d7; do
+    test ! -e "logs/run_evaluation/$r" || { echo "STOP: log folder for $r exists"; exit 1; }
+    ! compgen -G "*.$r.json" >/dev/null || { echo "STOP: report file for $r exists"; exit 1; }
+done
+python -m swebench.harness.run_evaluation --dataset_name SWE-bench/SWE-bench_Verified --split test \
+  --predictions_path qwen38.predictions.jsonl --max_workers 1 --cache_level env --clean false --run_id main-qwen38 </dev/null
+python -m swebench.harness.run_evaluation --dataset_name SWE-bench/SWE-bench_Verified --split test \
+  --predictions_path gemma4.predictions.jsonl --max_workers 1 --cache_level env --clean false --run_id main-gemma4 </dev/null
+python -m swebench.harness.run_evaluation --dataset_name SWE-bench/SWE-bench_Verified --split test \
+  --predictions_path gemma4_d7.predictions.jsonl --max_workers 1 --cache_level env --clean false --run_id main-gemma4-d7 </dev/null
+BASH
+```
+
+The image IDs and digests used are in docs/images.tsv.
+
+### 6h. Policy comparison
+
+From the repository root. The package is not installed, so PYTHONPATH=src is needed.
+
+```bash
+PYTHONPATH=src python3 benchmarks/compare_policies.py --tasks docs/main_tasks.json \
+  --qwen-run runs/main/qwen38/baseline_r2/baseline.jsonl --qwen-scores runs/main/harness/qwen3.8.main-qwen38.json \
+  --gemma-run runs/main/gemma4/baseline_r2/baseline.jsonl --gemma-scores runs/main/harness/gemma-4-26B-A4B-it.main-gemma4.json \
+  --reports data/main/explore/reports.jsonl --laya-report data/main/explore/laya_report.jsonl \
+  --laya-issue data/main/explore/laya_issue.jsonl --out-md docs/main_results.md --out-json docs/main_results.json
+```
+
+### 6i. Supplementary analyses (post hoc)
+
+```bash
+PYTHONPATH=src python3 benchmarks/supplementary.py --results docs/main_results.json \
+  --out-md docs/supplementary_results.md --out-json docs/supplementary_results.json
+```
+
+### 6j. Tests
 
 ```bash
 python -m pytest -q
 ```
 
-23 tests on synthetic data. No network or model calls.
+62 tests on synthetic data. No network or model calls.
