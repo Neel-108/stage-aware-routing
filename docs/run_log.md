@@ -167,3 +167,10 @@ Policy comparison
 - The single matched random draw in the main table (71.10M tokens) is above the 95% range of the repeated draws. Its token gap against Laya is not representative.
 - No statistically convincing advantage of Laya over random routing with the same model mix was shown under these conditions. One run per model, so run to run variation is not measured.
 - Results in docs/supplementary_results.md and .json. 62 tests passed. Commit 0d504c0.
+
+## 2026-12-12: live demonstration, task choice
+
+- First rule: the first task in docs/main_tasks.json, whatever its earlier outcome. That gave astropy__astropy-13977 and it is rejected because Qwen timed out on it in the main run and so the demo could take about 40 minutes.
+- Rule used instead and was fixed before running: the first task in docs/main_tasks.json where neither model timed out in the main runs. Task: django__django-11728.
+- One task with full pipeline (src/stage_routing/pipeline.py): exploration, Laya decision, repair with the chosen model, then scoring of the patch.
+- Output in runs/demo/django__django-11728. All artifacts are kept including also if a step fails. The demo shows that the system works end to end. It is not part of the evaluation and does not change docs/main_results.md or D13.
