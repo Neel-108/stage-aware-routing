@@ -180,3 +180,10 @@ Policy comparison
 - Rule fixed before running: the first task in docs/main_tasks.json that both models resolved in the main runs and that had a valid exploration report. Task: django__django-13028 (16 tasks meet the rule).
 - Chosen for solvability to show the full pipeline working, including scoring. 
 - Output in runs/demo/django__django-13028. D13 and the main results are unchanged.
+
+## 2026-12-12: live demonstrations, results
+
+- django__django-11728 (runs/demo/django__django-11728_r2): the exploration report was valid this time, Laya chose Gemma (0.6592, confidence 0.0744) and the Gemma repair timed out at 1800 s. Unresolved under D8, not scored. In the main run the same task had an invalid report (repository changed), so Laya was skipped and Qwen got it by fallback. A configuration check found the same code, settings, packages and task input as the main runs, so the difference came from the exploration agent acting differently between runs.
+- django__django-13028, first try (runs/demo/django__django-13028): Laya chose Qwen. The repair gate failed because the first probe took 16.46 s (limit 10 s), so the pipeline stopped before the repair as designed.
+- django__django-13028, second try (runs/demo/django__django-13028_r2): valid report, Laya chose Qwen (0.5943), gate passed, repair finished in 994.7 s (93 steps). Scored with SWE-bench 4.1.0 (run_id demo-django-13028): resolved.
+- The full pipeline ran from exploration to a scored resolved repair. The demonstrations are separate from the evaluation and do not change D13 or the main results.
