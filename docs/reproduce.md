@@ -12,7 +12,7 @@ Sections 1, 2 and 4 each run in their own bash process. A failed check stops tha
 mkdir -p ~/nir && cd ~/nir
 git clone https://github.com/mohammad-nour-alawad/Loc2Repair.git loc2repair
 git -C loc2repair checkout 399b4dca53e6dc3e06c4531be3222dc7ec4d4d3f
-git clone git@github.com:Neel-108/stage-aware-routing.git stage-aware-routing   # private, access required
+git clone https://github.com/Neel-108/stage-aware-routing.git stage-aware-routing
 cd ~/nir/loc2repair && uv venv --python 3.11 .venv
 ```
 
