@@ -23,6 +23,7 @@ The research topic covers all stages. This semester's first step covers two stag
 - [RSI-Router](https://arxiv.org/abs/2609.34712): A small model predicts the subtask at each step. In its tests, letting the small model judge difficulty directly did worse than random routing.
 - [NVIDIA NeMo Switchyard](https://github.com/NVIDIA-NeMo/Switchyard): Switchyard switches between a strong and a cheaper model at every step of an agent run based on tool results.
 - [Laya](https://github.com/NandhaKishorM/laya): An open decision model that answers a choice question with probabilities. Used here to pick the repair model.
+- Other decision models (Jev, Clef, pplx-decider) answer the same kind of choice question. They were not used here. See [Literature comparison](docs/literature_comparison.md).
 
 Compared with these, this project used one decision per task which is made by an existing decision model (Laya) from a short exploration report without additional model training. It was evaluated against simple and random baselines with all exploration and routing costs counted.
 

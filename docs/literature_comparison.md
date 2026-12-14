@@ -13,3 +13,14 @@ Facts come from the sources as summarized in the [literature review](literature/
 | [NVIDIA NeMo Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) (stage router) | Each LLM call in an agent run | Every call | Tool-result history, used to estimate the current stage | Heuristic score with an optional LLM classifier | Vendor-reported results, for example 72.86% accuracy with 22.6% cost savings (DeepSWE v1.1) | Chooses models during the run. This project makes one choice at the exploration and repair boundary |
 | [Laya](https://github.com/NandhaKishorM/laya) | Not a router | Not a router | Text and a choice question | Decision model, one forward pass | 0.766 accuracy against 0.362 for the base model (authors' typed-decisions benchmark) | Used here as the decision model |
 | This project | Repair model for the whole repair stage | Once, at the exploration and repair boundary | Short exploration report | Laya with fixed criteria, no additional model training | 28/50 resolved, 10 fewer than always Qwen, with 41.8% fewer tokens and 38.7% less execution time. No clear advantage over matched random (SWE-bench Verified, 50 tasks) | |
+
+
+## Other decision models considered
+
+Laya was recommended by the advisor who also provided access to it on the ITMO server. Other decision models from the literature review were not used:
+
+| Model | Key facts from the review | Why not used |
+|---|---|---|
+| Jev (TypeSafe AI) | Closed model, vendor-run evaluation only, paid API | Outside the approved project scope and budget |
+| Clef and Clef-Flash (Cloudflare) | 27B and 9B, Apache 2.0, median latency 209.3 ms and 38.8 ms (vendor measurements) | Outside the approved project scope. No access and paid API usage was outside the project budget. |
+| pplx-decider-v1-27b (Perplexity) | Fine-tuned from Qwen3.8-27B, about 49 GiB of GPU memory for weights | Outside the approved project scope. No access and paid API usage was outside the project budget. |
