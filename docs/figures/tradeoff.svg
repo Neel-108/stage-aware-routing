@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<title>Resolved tasks against tokens and time per routing policy</title>
+<rect width="1000" height="520" fill="white"/>
+<text x="30.0" y="32.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#191919" text-anchor="start" font-weight="bold">Repair success versus computational efficiency (50 tasks)</text>
+<text x="30.0" y="55.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Up and to the left is better. Laya with report in blue. Exploration and routing overhead included.</text>
+<text x="30.0" y="73.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">The token oracle uses known outcomes and excludes exploration and routing overhead.</text>
+<text x="30.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Resolved tasks (of 50)</text>
+<line x1="70" y1="430.0" x2="460" y2="430.0" stroke="#e5e5e5"/>
+<text x="62.0" y="434.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">15</text>
+<line x1="70" y1="380.0" x2="460" y2="380.0" stroke="#e5e5e5"/>
+<text x="62.0" y="384.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">20</text>
+<line x1="70" y1="330.0" x2="460" y2="330.0" stroke="#e5e5e5"/>
+<text x="62.0" y="334.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">25</text>
+<line x1="70" y1="280.0" x2="460" y2="280.0" stroke="#e5e5e5"/>
+<text x="62.0" y="284.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">30</text>
+<line x1="70" y1="230.0" x2="460" y2="230.0" stroke="#e5e5e5"/>
+<text x="62.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">35</text>
+<line x1="70" y1="180.0" x2="460" y2="180.0" stroke="#e5e5e5"/>
+<text x="62.0" y="184.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">40</text>
+<line x1="70" y1="130.0" x2="460" y2="130.0" stroke="#e5e5e5"/>
+<text x="62.0" y="134.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">45</text>
+<text x="70.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">20</text>
+<text x="113.3" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">30</text>
+<text x="156.7" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">40</text>
+<text x="200.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">50</text>
+<text x="243.3" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">60</text>
+<text x="286.7" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">70</text>
+<text x="330.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">80</text>
+<text x="373.3" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">90</text>
+<text x="416.7" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">100</text>
+<text x="460.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">110</text>
+<line x1="70" y1="430" x2="460" y2="430" stroke="#999999"/>
+<text x="265.0" y="470.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">Tokens (millions)</text>
+<circle cx="421.6" cy="200.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<circle cx="97.6" cy="390.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<line x1="241.1" y1="290.0" x2="207.1" y2="252.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="241.1" cy="290.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<line x1="291.4" y1="290.0" x2="335.4" y2="252.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="291.4" cy="290.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<line x1="276.1" y1="300.0" x2="320.1" y2="326.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="276.1" cy="300.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<line x1="238.4" y1="300.0" x2="204.4" y2="330.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="238.4" cy="300.0" r="6" fill="#257de0" stroke="white" stroke-width="2"/>
+<line x1="270.1" y1="290.0" x2="270.1" y2="236.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="270.1" cy="290.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<circle cx="259.1" cy="170.0" r="6" fill="white" stroke="#7a7a7a" stroke-width="2"/>
+<text x="405.6" y="204.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="end" font-weight="normal">Always Qwen (38)</text>
+<text x="113.6" y="394.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="start" font-weight="normal">Always Gemma (19)</text>
+<text x="205.1" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="end" font-weight="normal">Random (29)</text>
+<text x="337.4" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="start" font-weight="normal">Matched random (29)</text>
+<text x="337.4" y="269.0" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" text-anchor="start" font-weight="normal">single draw</text>
+<text x="322.1" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="start" font-weight="normal">One-file rule (28)</text>
+<text x="202.4" y="334.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="end" font-weight="bold">Laya with report (28)</text>
+<text x="270.1" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">Laya, issue only (29)</text>
+<text x="275.1" y="174.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="start" font-weight="normal">Token oracle (bound) (41)</text>
+<line x1="570" y1="430.0" x2="960" y2="430.0" stroke="#e5e5e5"/>
+<text x="562.0" y="434.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">15</text>
+<line x1="570" y1="380.0" x2="960" y2="380.0" stroke="#e5e5e5"/>
+<text x="562.0" y="384.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">20</text>
+<line x1="570" y1="330.0" x2="960" y2="330.0" stroke="#e5e5e5"/>
+<text x="562.0" y="334.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">25</text>
+<line x1="570" y1="280.0" x2="960" y2="280.0" stroke="#e5e5e5"/>
+<text x="562.0" y="284.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">30</text>
+<line x1="570" y1="230.0" x2="960" y2="230.0" stroke="#e5e5e5"/>
+<text x="562.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">35</text>
+<line x1="570" y1="180.0" x2="960" y2="180.0" stroke="#e5e5e5"/>
+<text x="562.0" y="184.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">40</text>
+<line x1="570" y1="130.0" x2="960" y2="130.0" stroke="#e5e5e5"/>
+<text x="562.0" y="134.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">45</text>
+<text x="570.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">3</text>
+<text x="618.8" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">4</text>
+<text x="667.5" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">5</text>
+<text x="716.2" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">6</text>
+<text x="765.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">7</text>
+<text x="813.8" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">8</text>
+<text x="862.5" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">9</text>
+<text x="911.2" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">10</text>
+<text x="960.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">11</text>
+<line x1="570" y1="430" x2="960" y2="430" stroke="#999999"/>
+<text x="765.0" y="470.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">Time (hours)</text>
+<circle cx="913.0" cy="200.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<circle cx="590.2" cy="390.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<line x1="764.1" y1="290.0" x2="808.1" y2="262.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="764.1" cy="290.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<line x1="713.2" y1="290.0" x2="679.2" y2="252.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="713.2" cy="290.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<line x1="783.4" y1="300.0" x2="827.4" y2="326.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="783.4" cy="300.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<line x1="723.4" y1="300.0" x2="689.4" y2="330.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="723.4" cy="300.0" r="6" fill="#257de0" stroke="white" stroke-width="2"/>
+<line x1="749.1" y1="290.0" x2="759.1" y2="236.0" stroke="#7a7a7a" stroke-width="1"/>
+<circle cx="749.1" cy="290.0" r="6" fill="#7a7a7a" stroke="white" stroke-width="2"/>
+<circle cx="696.8" cy="170.0" r="6" fill="white" stroke="#7a7a7a" stroke-width="2"/>
+<text x="897.0" y="204.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="end" font-weight="normal">Always Qwen (38)</text>
+<text x="606.2" y="394.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="start" font-weight="normal">Always Gemma (19)</text>
+<text x="810.1" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="start" font-weight="normal">Random (29)</text>
+<text x="677.2" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="end" font-weight="normal">Matched random (29)</text>
+<text x="677.2" y="269.0" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666" text-anchor="end" font-weight="normal">single draw</text>
+<text x="829.4" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="start" font-weight="normal">One-file rule (28)</text>
+<text x="687.4" y="334.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="end" font-weight="bold">Laya with report (28)</text>
+<text x="759.1" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">Laya, issue only (29)</text>
+<text x="680.8" y="174.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#191919" text-anchor="end" font-weight="normal">Token oracle (bound) (41)</text>
+</svg>

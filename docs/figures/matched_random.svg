@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<title>Resolved tasks in 10,000 matched random draws</title>
+<rect width="1000" height="520" fill="white"/>
+<text x="30.0" y="32.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#191919" text-anchor="start" font-weight="bold">Matched random repeated 10,000 times (post hoc analysis)</text>
+<text x="30.0" y="55.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Each draw sends 32 tasks to Gemma and the rest to Qwen. Random draws shown without exploration or routing overhead.</text>
+<text x="30.0" y="73.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Seed 2030, same draws as docs/supplementary_results.md. Mean 25.8, 95% empirical range 22 to 30, Laya with report 28.</text>
+<line x1="90" y1="430.0" x2="910" y2="430.0" stroke="#e5e5e5"/>
+<text x="82.0" y="434.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0</text>
+<line x1="90" y1="355.0" x2="910" y2="355.0" stroke="#e5e5e5"/>
+<text x="82.0" y="359.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">500</text>
+<line x1="90" y1="280.0" x2="910" y2="280.0" stroke="#e5e5e5"/>
+<text x="82.0" y="284.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1,000</text>
+<line x1="90" y1="205.0" x2="910" y2="205.0" stroke="#e5e5e5"/>
+<text x="82.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1,500</text>
+<line x1="90" y1="130.0" x2="910" y2="130.0" stroke="#e5e5e5"/>
+<text x="82.0" y="134.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">2,000</text>
+<text x="30.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Number of draws</text>
+<rect x="305.8" y="130" width="388.4" height="300" fill="#7a7a7a" fill-opacity="0.08"/>
+<rect x="135.2" y="429.7" width="39.2" height="0.3" rx="3" fill="#7a7a7a"/>
+<rect x="178.3" y="429.1" width="39.2" height="0.9" rx="3" fill="#7a7a7a"/>
+<rect x="221.5" y="425.2" width="39.2" height="4.8" rx="3" fill="#7a7a7a"/>
+<rect x="264.6" y="410.2" width="39.2" height="19.8" rx="3" fill="#7a7a7a"/>
+<rect x="307.8" y="375.6" width="39.2" height="54.4" rx="3" fill="#7a7a7a"/>
+<rect x="350.9" y="310.0" width="39.2" height="120.0" rx="3" fill="#7a7a7a"/>
+<rect x="394.1" y="230.3" width="39.2" height="199.7" rx="3" fill="#7a7a7a"/>
+<rect x="437.3" y="165.2" width="39.2" height="264.8" rx="3" fill="#7a7a7a"/>
+<rect x="480.4" y="155.7" width="39.2" height="274.3" rx="3" fill="#7a7a7a"/>
+<rect x="523.6" y="181.6" width="39.2" height="248.4" rx="3" fill="#7a7a7a"/>
+<rect x="566.7" y="262.1" width="39.2" height="167.9" rx="3" fill="#7a7a7a"/>
+<rect x="609.9" y="341.2" width="39.2" height="88.8" rx="3" fill="#7a7a7a"/>
+<rect x="653.1" y="389.2" width="39.2" height="40.8" rx="3" fill="#7a7a7a"/>
+<rect x="696.2" y="418.8" width="39.2" height="11.2" rx="3" fill="#7a7a7a"/>
+<rect x="739.4" y="427.3" width="39.2" height="2.7" rx="3" fill="#7a7a7a"/>
+<rect x="782.5" y="429.1" width="39.2" height="0.9" rx="3" fill="#7a7a7a"/>
+<rect x="825.7" y="429.7" width="39.2" height="0.3" rx="3" fill="#7a7a7a"/>
+<text x="111.6" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">17</text>
+<text x="154.7" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">18</text>
+<text x="197.9" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">19</text>
+<text x="241.1" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">20</text>
+<text x="284.2" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">21</text>
+<text x="327.4" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">22</text>
+<text x="370.5" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">23</text>
+<text x="413.7" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">24</text>
+<text x="456.8" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">25</text>
+<text x="500.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">26</text>
+<text x="543.2" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">27</text>
+<text x="586.3" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">28</text>
+<text x="629.5" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">29</text>
+<text x="672.6" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">30</text>
+<text x="715.8" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">31</text>
+<text x="758.9" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">32</text>
+<text x="802.1" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">33</text>
+<text x="845.3" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">34</text>
+<text x="888.4" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">35</text>
+<line x1="90" y1="430" x2="910" y2="430" stroke="#999999"/>
+<text x="500.0" y="472.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">Resolved tasks (of 50) per draw</text>
+<line x1="586.3" y1="124" x2="586.3" y2="430" stroke="#257de0" stroke-width="2"/>
+<text x="592.3" y="138.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="start" font-weight="bold">Laya with report: 28</text>
+<line x1="491.8" y1="150" x2="491.8" y2="430" stroke="#191919" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="491.8" y1="124" x2="491.8" y2="150" stroke="#191919" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="485.8" y="138.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="end" font-weight="normal">Mean of draws: 25.8</text>
+<text x="309.8" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="start" font-weight="normal">95% empirical range</text>
+<text x="309.8" y="184.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="start" font-weight="normal">22 to 30</text>
+</svg>

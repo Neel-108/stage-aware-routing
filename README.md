@@ -79,6 +79,12 @@ Exploration and Laya overhead included.
 
 Conclusion: Laya reduced token usage and execution time compared with always Qwen but these results did not show a convincing advantage over simpler routing methods.
 
+![Routing policies on 50 tasks](docs/figures/comparison.svg)
+
+![Repair success versus computational efficiency](docs/figures/tradeoff.svg)
+
+More figures: [matched random draws](docs/figures/matched_random.svg) and [ablation](docs/figures/ablation.svg).
+
 Full tables: [Main results](docs/main_results.md) and [Supplementary results](docs/supplementary_results.md).
 
 ## Live demonstration
