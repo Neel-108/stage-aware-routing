@@ -84,7 +84,12 @@ Conclusion: Laya reduced token usage and execution time compared with always Qwe
 
 ![Repair success versus computational efficiency](docs/figures/tradeoff.svg)
 
-More figures: [matched random draws](docs/figures/matched_random.svg) and [ablation](docs/figures/ablation.svg).
+| # | More results | Link |
+|---|---|---|
+| 1 | Matched random draws (post hoc) | [matched_random.svg](docs/figures/matched_random.svg) |
+| 2 | Ablation: report against issue only | [ablation.svg](docs/figures/ablation.svg) |
+| 3 | Routing thresholds (post hoc) | [thresholds.svg](docs/figures/thresholds.svg) |
+| 4 | Routing decisions, Laya confidence and Threshold curve (post hoc) | [routing_analysis.md](docs/routing_analysis.md) |
 
 Full tables: [Main results](docs/main_results.md) and [Supplementary results](docs/supplementary_results.md).
 

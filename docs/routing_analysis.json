@@ -1,0 +1,465 @@
+{
+  "note": "Supplementary post hoc analyses after the advisor's feedback on 15 Dec. D13 and the main results are unchanged.",
+  "decisions": {
+    "with report": {
+      "laya_decisions": 44,
+      "categories": {
+        "Gemma chosen, both models solve": 12,
+        "Gemma chosen, only Gemma solves: right": 3,
+        "Gemma chosen, only Qwen solves: routing error, task lost": 13,
+        "Gemma chosen, neither solves: no loss": 4,
+        "Qwen chosen, both models solve": 4,
+        "Qwen chosen, only Qwen solves: right": 5,
+        "Qwen chosen, only Gemma solves: routing error, task lost": 0,
+        "Qwen chosen, neither solves: no loss": 3
+      },
+      "both_solved_gemma_used_fewer_tokens": {
+        "gemma chosen": 12,
+        "qwen chosen": 4
+      },
+      "fallbacks_by_outcome": {
+        "both": 0,
+        "qwen only": 4,
+        "gemma only": 0,
+        "neither": 2
+      }
+    },
+    "issue only": {
+      "laya_decisions": 49,
+      "categories": {
+        "Gemma chosen, both models solve": 7,
+        "Gemma chosen, only Gemma solves: right": 2,
+        "Gemma chosen, only Qwen solves: routing error, task lost": 11,
+        "Gemma chosen, neither solves: no loss": 7,
+        "Qwen chosen, both models solve": 8,
+        "Qwen chosen, only Qwen solves: right": 11,
+        "Qwen chosen, only Gemma solves: routing error, task lost": 1,
+        "Qwen chosen, neither solves: no loss": 2
+      },
+      "both_solved_gemma_used_fewer_tokens": {
+        "gemma chosen": 7,
+        "qwen chosen": 8
+      },
+      "fallbacks_by_outcome": {
+        "both": 1,
+        "qwen only": 0,
+        "gemma only": 0,
+        "neither": 0
+      }
+    }
+  },
+  "confidence": {
+    "with report": {
+      "p_gemma_min": 0.3961,
+      "p_gemma_max": 0.7085,
+      "p_gemma_median": 0.5174,
+      "answer_confidence_max": 0.7085,
+      "confidence_max": 0.1294,
+      "bands": [
+        {
+          "band": "0.50 to 0.55",
+          "tasks": 24,
+          "routing_errors": 6,
+          "resolved": 13,
+          "resolved_rate": 0.542
+        },
+        {
+          "band": "0.55 to 0.60",
+          "tasks": 10,
+          "routing_errors": 3,
+          "resolved": 7,
+          "resolved_rate": 0.7
+        },
+        {
+          "band": "0.60 to 0.65",
+          "tasks": 6,
+          "routing_errors": 2,
+          "resolved": 2,
+          "resolved_rate": 0.333
+        },
+        {
+          "band": "0.65 to 1.00",
+          "tasks": 4,
+          "routing_errors": 2,
+          "resolved": 2,
+          "resolved_rate": 0.5
+        }
+      ]
+    },
+    "issue only": {
+      "p_gemma_min": 0.3604,
+      "p_gemma_max": 0.6652,
+      "p_gemma_median": 0.5092,
+      "answer_confidence_max": 0.6652,
+      "confidence_max": 0.0802,
+      "bands": [
+        {
+          "band": "0.50 to 0.55",
+          "tasks": 21,
+          "routing_errors": 5,
+          "resolved": 12,
+          "resolved_rate": 0.571
+        },
+        {
+          "band": "0.55 to 0.60",
+          "tasks": 22,
+          "routing_errors": 4,
+          "resolved": 14,
+          "resolved_rate": 0.636
+        },
+        {
+          "band": "0.60 to 0.65",
+          "tasks": 5,
+          "routing_errors": 2,
+          "resolved": 2,
+          "resolved_rate": 0.4
+        },
+        {
+          "band": "0.65 to 1.00",
+          "tasks": 1,
+          "routing_errors": 1,
+          "resolved": 0,
+          "resolved_rate": 0.0
+        }
+      ]
+    }
+  },
+  "thresholds": [
+    {
+      "threshold": 0.0,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.3,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.31,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.32,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.33,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.34,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.35,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.36,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.37,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.38,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.39,
+      "to_gemma": 44,
+      "resolved": 23,
+      "tokens_M": 42.64,
+      "hours": 4.78
+    },
+    {
+      "threshold": 0.4,
+      "to_gemma": 43,
+      "resolved": 23,
+      "tokens_M": 43.71,
+      "hours": 5.17
+    },
+    {
+      "threshold": 0.41,
+      "to_gemma": 43,
+      "resolved": 23,
+      "tokens_M": 43.71,
+      "hours": 5.17
+    },
+    {
+      "threshold": 0.42,
+      "to_gemma": 41,
+      "resolved": 24,
+      "tokens_M": 48.36,
+      "hours": 5.4
+    },
+    {
+      "threshold": 0.43,
+      "to_gemma": 41,
+      "resolved": 24,
+      "tokens_M": 48.36,
+      "hours": 5.4
+    },
+    {
+      "threshold": 0.44,
+      "to_gemma": 41,
+      "resolved": 24,
+      "tokens_M": 48.36,
+      "hours": 5.4
+    },
+    {
+      "threshold": 0.45,
+      "to_gemma": 39,
+      "resolved": 25,
+      "tokens_M": 50.2,
+      "hours": 5.57
+    },
+    {
+      "threshold": 0.46,
+      "to_gemma": 37,
+      "resolved": 27,
+      "tokens_M": 52.71,
+      "hours": 5.62
+    },
+    {
+      "threshold": 0.47,
+      "to_gemma": 36,
+      "resolved": 27,
+      "tokens_M": 54.31,
+      "hours": 6.05
+    },
+    {
+      "threshold": 0.48,
+      "to_gemma": 34,
+      "resolved": 28,
+      "tokens_M": 55.69,
+      "hours": 5.96
+    },
+    {
+      "threshold": 0.49,
+      "to_gemma": 33,
+      "resolved": 28,
+      "tokens_M": 56.23,
+      "hours": 6.02
+    },
+    {
+      "threshold": 0.5,
+      "to_gemma": 32,
+      "resolved": 28,
+      "tokens_M": 58.87,
+      "hours": 6.15
+    },
+    {
+      "threshold": 0.51,
+      "to_gemma": 26,
+      "resolved": 27,
+      "tokens_M": 65.65,
+      "hours": 6.66
+    },
+    {
+      "threshold": 0.52,
+      "to_gemma": 21,
+      "resolved": 29,
+      "tokens_M": 73.51,
+      "hours": 7.56
+    },
+    {
+      "threshold": 0.53,
+      "to_gemma": 20,
+      "resolved": 29,
+      "tokens_M": 74.85,
+      "hours": 7.71
+    },
+    {
+      "threshold": 0.54,
+      "to_gemma": 18,
+      "resolved": 29,
+      "tokens_M": 78.28,
+      "hours": 8.48
+    },
+    {
+      "threshold": 0.55,
+      "to_gemma": 15,
+      "resolved": 32,
+      "tokens_M": 75.18,
+      "hours": 8.52
+    },
+    {
+      "threshold": 0.56,
+      "to_gemma": 13,
+      "resolved": 32,
+      "tokens_M": 76.62,
+      "hours": 8.62
+    },
+    {
+      "threshold": 0.57,
+      "to_gemma": 13,
+      "resolved": 32,
+      "tokens_M": 76.62,
+      "hours": 8.62
+    },
+    {
+      "threshold": 0.58,
+      "to_gemma": 11,
+      "resolved": 34,
+      "tokens_M": 80.42,
+      "hours": 8.91
+    },
+    {
+      "threshold": 0.59,
+      "to_gemma": 9,
+      "resolved": 35,
+      "tokens_M": 85.73,
+      "hours": 9.18
+    },
+    {
+      "threshold": 0.6,
+      "to_gemma": 9,
+      "resolved": 35,
+      "tokens_M": 85.73,
+      "hours": 9.18
+    },
+    {
+      "threshold": 0.61,
+      "to_gemma": 9,
+      "resolved": 35,
+      "tokens_M": 85.73,
+      "hours": 9.18
+    },
+    {
+      "threshold": 0.62,
+      "to_gemma": 8,
+      "resolved": 36,
+      "tokens_M": 85.17,
+      "hours": 9.03
+    },
+    {
+      "threshold": 0.63,
+      "to_gemma": 8,
+      "resolved": 36,
+      "tokens_M": 85.17,
+      "hours": 9.03
+    },
+    {
+      "threshold": 0.64,
+      "to_gemma": 7,
+      "resolved": 37,
+      "tokens_M": 85.91,
+      "hours": 9.13
+    },
+    {
+      "threshold": 0.65,
+      "to_gemma": 4,
+      "resolved": 36,
+      "tokens_M": 93.17,
+      "hours": 10.04
+    },
+    {
+      "threshold": 0.66,
+      "to_gemma": 2,
+      "resolved": 37,
+      "tokens_M": 106.48,
+      "hours": 10.52
+    },
+    {
+      "threshold": 0.67,
+      "to_gemma": 2,
+      "resolved": 37,
+      "tokens_M": 106.48,
+      "hours": 10.52
+    },
+    {
+      "threshold": 0.68,
+      "to_gemma": 1,
+      "resolved": 37,
+      "tokens_M": 106.94,
+      "hours": 10.57
+    },
+    {
+      "threshold": 0.69,
+      "to_gemma": 1,
+      "resolved": 37,
+      "tokens_M": 106.94,
+      "hours": 10.57
+    },
+    {
+      "threshold": 0.7,
+      "to_gemma": 1,
+      "resolved": 37,
+      "tokens_M": 106.94,
+      "hours": 10.57
+    },
+    {
+      "threshold": 0.71,
+      "to_gemma": 0,
+      "resolved": 38,
+      "tokens_M": 109.41,
+      "hours": 10.74
+    },
+    {
+      "threshold": 0.72,
+      "to_gemma": 0,
+      "resolved": 38,
+      "tokens_M": 109.41,
+      "hours": 10.74
+    },
+    {
+      "threshold": 0.73,
+      "to_gemma": 0,
+      "resolved": 38,
+      "tokens_M": 109.41,
+      "hours": 10.74
+    },
+    {
+      "threshold": 0.74,
+      "to_gemma": 0,
+      "resolved": 38,
+      "tokens_M": 109.41,
+      "hours": 10.74
+    },
+    {
+      "threshold": 0.75,
+      "to_gemma": 0,
+      "resolved": 38,
+      "tokens_M": 109.41,
+      "hours": 10.74
+    },
+    {
+      "threshold": 1.01,
+      "to_gemma": 0,
+      "resolved": 38,
+      "tokens_M": 109.41,
+      "hours": 10.74
+    }
+  ]
+}
