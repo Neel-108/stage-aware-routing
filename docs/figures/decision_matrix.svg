@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="380" viewBox="0 0 1110 380">
+<title>Routing decisions against what both models did on each task</title>
+<rect width="1110" height="380" fill="white"/>
+<text x="30.0" y="32.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#191919" text-anchor="start" font-weight="bold">Routing decisions against the actual outcome of both models (50 tasks, post hoc)</text>
+<text x="30.0" y="55.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Rows: the model Laya chose, or the fallback to Qwen. Columns: what Qwen and Gemma did on the task in the main runs.</text>
+<rect x="30" y="68" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="48.0" y="78.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">only the chosen model solves</text>
+<rect x="240" y="68" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="258.0" y="78.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">routing error, task lost</text>
+<rect x="420" y="68" width="12" height="12" rx="2" fill="#ececec"/>
+<text x="438.0" y="78.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">choice made no difference to repair success</text>
+<rect x="730" y="68" width="12" height="12" rx="2" fill="#7a7a7a"/>
+<text x="748.0" y="78.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">fallback to Qwen, not a Laya choice</text>
+<text x="30.0" y="118.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="bold">Laya with report</text>
+<text x="208.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Both</text>
+<text x="208.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">models solve</text>
+<text x="304.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Only</text>
+<text x="304.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Qwen solves</text>
+<text x="400.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Only</text>
+<text x="400.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Gemma solves</text>
+<text x="496.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Neither</text>
+<text x="496.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">solves</text>
+<text x="150.0" y="197.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">Laya chose Gemma</text>
+<text x="150.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">32 tasks</text>
+<rect x="162.0" y="172.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="208.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">12</text>
+<rect x="258.0" y="172.0" width="92" height="54" rx="4" fill="#f47230"/>
+<text x="304.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">13</text>
+<rect x="354.0" y="172.0" width="92" height="54" rx="4" fill="#257de0"/>
+<text x="400.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">3</text>
+<rect x="450.0" y="172.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="496.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">4</text>
+<text x="150.0" y="255.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">Laya chose Qwen</text>
+<text x="150.0" y="270.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">12 tasks</text>
+<rect x="162.0" y="230.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="208.0" y="264.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">4</text>
+<rect x="258.0" y="230.0" width="92" height="54" rx="4" fill="#257de0"/>
+<text x="304.0" y="264.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">5</text>
+<rect x="354.0" y="230.0" width="92" height="54" rx="4" fill="#f47230" fill-opacity="0.25"/>
+<text x="400.0" y="264.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">0</text>
+<rect x="450.0" y="230.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="496.0" y="264.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">3</text>
+<text x="150.0" y="313.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">Fallback to Qwen</text>
+<text x="150.0" y="328.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">6 tasks</text>
+<rect x="162.0" y="288.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="208.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">0</text>
+<rect x="258.0" y="288.0" width="92" height="54" rx="4" fill="#7a7a7a"/>
+<text x="304.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">4</text>
+<rect x="354.0" y="288.0" width="92" height="54" rx="4" fill="#7a7a7a" fill-opacity="0.25"/>
+<text x="400.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">0</text>
+<rect x="450.0" y="288.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="496.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">2</text>
+<text x="570.0" y="118.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="bold">Laya with issue text only (ablation)</text>
+<text x="748.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Both</text>
+<text x="748.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">models solve</text>
+<text x="844.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Only</text>
+<text x="844.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Qwen solves</text>
+<text x="940.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Only</text>
+<text x="940.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Gemma solves</text>
+<text x="1036.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">Neither</text>
+<text x="1036.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">solves</text>
+<text x="690.0" y="197.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">Laya chose Gemma</text>
+<text x="690.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">27 tasks</text>
+<rect x="702.0" y="172.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="748.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">7</text>
+<rect x="798.0" y="172.0" width="92" height="54" rx="4" fill="#f47230"/>
+<text x="844.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">11</text>
+<rect x="894.0" y="172.0" width="92" height="54" rx="4" fill="#257de0"/>
+<text x="940.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">2</text>
+<rect x="990.0" y="172.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="1036.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">7</text>
+<text x="690.0" y="255.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">Laya chose Qwen</text>
+<text x="690.0" y="270.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">22 tasks</text>
+<rect x="702.0" y="230.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="748.0" y="264.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">8</text>
+<rect x="798.0" y="230.0" width="92" height="54" rx="4" fill="#257de0"/>
+<text x="844.0" y="264.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">11</text>
+<rect x="894.0" y="230.0" width="92" height="54" rx="4" fill="#f47230"/>
+<text x="940.0" y="264.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="bold">1</text>
+<rect x="990.0" y="230.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="1036.0" y="264.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">2</text>
+<text x="690.0" y="313.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">Fallback to Qwen</text>
+<text x="690.0" y="328.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1 tasks</text>
+<rect x="702.0" y="288.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="748.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">1</text>
+<rect x="798.0" y="288.0" width="92" height="54" rx="4" fill="#7a7a7a" fill-opacity="0.25"/>
+<text x="844.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">0</text>
+<rect x="894.0" y="288.0" width="92" height="54" rx="4" fill="#7a7a7a" fill-opacity="0.25"/>
+<text x="940.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">0</text>
+<rect x="990.0" y="288.0" width="92" height="54" rx="4" fill="#ececec"/>
+<text x="1036.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#191919" text-anchor="middle" font-weight="bold">0</text>
+</svg>

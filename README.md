@@ -90,6 +90,7 @@ Conclusion: Laya reduced token usage and execution time compared with always Qwe
 | 2 | Ablation: report against issue only | [ablation.svg](docs/figures/ablation.svg) |
 | 3 | Routing thresholds (post hoc) | [thresholds.svg](docs/figures/thresholds.svg) |
 | 4 | Routing decisions, Laya confidence and Threshold curve (post hoc) | [routing_analysis.md](docs/routing_analysis.md) |
+| 5 | Routing decision matrix (post hoc) | [decision_matrix.svg](docs/figures/decision_matrix.svg) |
 
 Full tables: [Main results](docs/main_results.md) and [Supplementary results](docs/supplementary_results.md).
 
