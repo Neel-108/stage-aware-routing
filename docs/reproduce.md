@@ -406,3 +406,28 @@ python -m pytest -q
 ```
 
 62 tests on synthetic data. No network or model calls.
+
+### 6k. Figures and routing analyses (post hoc)
+
+From the repository root every output goes to a new temporary folder and is compared with the committed file so nothing committed is overwritten. The block stops at the first file that differs. Please note that routing_analysis.py needs the two Laya decision files from 6e.
+
+```bash
+(
+set -euo pipefail
+T=$(mktemp -d)
+PYTHONPATH=src python3 benchmarks/plot_results.py --results docs/main_results.json \
+  --supplementary docs/supplementary_results.json --out-dir "$T/figures" </dev/null
+python3 benchmarks/routing_analysis.py --results docs/main_results.json \
+  --laya-report data/main/explore/laya_report.jsonl --laya-issue data/main/explore/laya_issue.jsonl \
+  --out-md "$T/routing_analysis.md" --out-json "$T/routing_analysis.json" \
+  --out-svg "$T/figures/thresholds.svg" </dev/null >/dev/null
+python3 benchmarks/plot_decisions.py --analysis "$T/routing_analysis.json" \
+  --out "$T/figures/decision_matrix.svg" </dev/null
+for f in comparison tradeoff matched_random ablation thresholds decision_matrix; do
+  cmp "$T/figures/$f.svg" "docs/figures/$f.svg"
+done
+cmp "$T/routing_analysis.md" docs/routing_analysis.md
+cmp "$T/routing_analysis.json" docs/routing_analysis.json
+echo "All figures and routing analysis files match."
+)
+```
