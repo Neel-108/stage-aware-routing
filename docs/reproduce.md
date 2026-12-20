@@ -423,7 +423,9 @@ python3 benchmarks/routing_analysis.py --results docs/main_results.json \
   --out-svg "$T/figures/thresholds.svg" </dev/null >/dev/null
 python3 benchmarks/plot_decisions.py --analysis "$T/routing_analysis.json" \
   --out "$T/figures/decision_matrix.svg" </dev/null
-for f in comparison tradeoff matched_random ablation thresholds decision_matrix; do
+python3 benchmarks/plot_simple_matrix.py --analysis "$T/routing_analysis.json" \
+  --out "$T/figures/decision_matrix_simple.svg" </dev/null  
+for f in comparison tradeoff matched_random ablation thresholds decision_matrix decision_matrix_simple; do
   cmp "$T/figures/$f.svg" "docs/figures/$f.svg"
 done
 cmp "$T/routing_analysis.md" docs/routing_analysis.md
