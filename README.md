@@ -4,9 +4,9 @@ ITMO University, Master's research project (NIR), Semester 1, 2026/27.
 
 Author: Swapnil Panchal
 
-Supervisor: Prof. Sergey Ivanov
+Supervisor: Sergey V. Ivanov, PhD, Associate Professor
 
-Scientific Advisor: Mohammad Nour Al Awad
+Scientific Advisor: Mohammad Nour Al Awad, PhD
 
 ## Contents
 1. [Problem](#problem)
