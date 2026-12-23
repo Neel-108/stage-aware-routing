@@ -117,7 +117,7 @@ Conclusion: Laya reduced token usage and execution time compared with always Qwe
 Full tables: [Main results](docs/main_results.md) and [Supplementary results](docs/supplementary_results.md).
 
 ## Routing analyses (post hoc)
-These analyses were added after the main results, on the scientific advisor's recommendation. They use only the recorded results and decisions.
+These analyses were added after the main results. They use only the recorded results and decisions.
 - All 13 tasks lost by Laya's routing were sent to Gemma although only Qwen solved them. Choosing Qwen lost no task.
 - Laya's probability for Gemma stayed between 0.396 and 0.709 (median 0.518). The probability for the chosen model was between 0.50 and 0.55 in 24 of the 44 report-based decisions, and no clear link between higher confidence and fewer routing errors was observed.
 - A Gemma threshold of 0.64 would have resolved 37/50 with 85.91M tokens and 9.13 h, about 15% fewer tokens and 9% less time than always Qwen. It was found on the same 50 tasks and needs validation on new tasks.
@@ -145,12 +145,12 @@ The full pipeline was run live on two tasks. Both runs are separate from the eva
 - The exporter and the harness load the latest dataset revision. At scoring time it matched the pinned revision 78f471bf. At export time only task IDs were checked and no task contents were checked separately.
 
 ## Data availability
-Committed in this repository: the task lists, the per-task policy results ([main_results.json](docs/main_results.json)), the supplementary results, the routing analysis outputs and all figures. All figures and both routing analysis files were reproduced byte for byte with the commands in [Reproduce](docs/reproduce.md), section 6k. Reproducing the routing analysis requires the original Laya decision files.
+Committed in this repository: The task lists, the per-task policy results ([main_results.json](docs/main_results.json)), the supplementary results, the routing analysis outputs and all figures. All figures and both routing analysis files were reproduced byte for byte with the commands in [Reproduce](docs/reproduce.md), section 6k. Reproducing the routing analysis requires the original Laya decision files.
 
-Pending permission from the scientific advisor: the repair run summaries, the SWE-bench scoring reports, the exploration reports and both Laya decision files. These are needed to rerun the policy comparison and the routing analysis from their original inputs.
+Publication pending permission: The repair run summaries, the SWE-bench scoring reports, the exploration reports and both Laya decision files. These are needed to rerun the policy comparison and the routing analysis from their original inputs.
 
 ## Future work
-As agreed with the scientific advisor, the next stage will study structured exploration reports, execution signals and dynamic model routing during execution instead of a single decision per task. Any new routing rule, including a threshold such as 0.64, will be tested on new tasks.
+As agreed with the scientific advisor, the next stage will study structured exploration reports, execution signals and dynamic model routing during execution instead of a single decision per task. 
 
 ## Quickstart
 Setup used for all runs: Windows 11, WSL2 (Ubuntu 26.04.1), Docker Desktop with WSL integration, Python 3.11.18 (uv).
@@ -207,7 +207,8 @@ Full steps, including dataset export, sandbox checks and scoring: [Reproduce](do
 Swapnil Panchal. Stage-Aware Model Routing for Coding Agents. Master's research project (NIR), ITMO University, 2026. https://github.com/Neel-108/stage-aware-routing
 
 ## Acknowledgements
-Thanks to Prof. Sergey Ivanov (supervisor) and Mohammad Nour Al Awad (scientific advisor) for their guidance, and to the scientific advisor for access to the ITMO-hosted models and Laya. This project builds on [Loc2Repair](https://github.com/mohammad-nour-alawad/Loc2Repair), [mini-SWE-agent](https://mini-swe-agent.com), [SWE-bench](https://www.swebench.com) and [Laya](https://github.com/NandhaKishorM/laya).
+Thanks to Prof. Sergey Ivanov (supervisor) and Mohammad Nour Al Awad (scientific advisor) for their guidance and for access to the ITMO-hosted models and Laya. 
+This project builds on [Loc2Repair](https://github.com/mohammad-nour-alawad/Loc2Repair), [mini-SWE-agent](https://mini-swe-agent.com), [SWE-bench](https://www.swebench.com) and [Laya](https://github.com/NandhaKishorM/laya).
 
 ## Contact
 GitHub: [Neel-108](https://github.com/Neel-108)
