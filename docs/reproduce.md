@@ -433,3 +433,27 @@ cmp "$T/routing_analysis.json" docs/routing_analysis.json
 echo "All figures and routing analysis files match."
 )
 ```
+
+### 6l. Published experimental inputs
+
+The 7 input files are committed in runs/main/ and data/main/explore/. The block checks their hashes, rebuilds the main and supplementary results in a temporary folder and compares them with the committed files.
+
+```bash
+(
+set -euo pipefail
+sha256sum -c docs/data_sha256.txt
+T=$(mktemp -d)
+PYTHONPATH=src python3 benchmarks/compare_policies.py --tasks docs/main_tasks.json \
+  --qwen-run runs/main/qwen38/baseline_r2/baseline.jsonl --qwen-scores runs/main/harness/qwen3.8.main-qwen38.json \
+  --gemma-run runs/main/gemma4/baseline_r2/baseline.jsonl --gemma-scores runs/main/harness/gemma-4-26B-A4B-it.main-gemma4.json \
+  --reports data/main/explore/reports.jsonl --laya-report data/main/explore/laya_report.jsonl \
+  --laya-issue data/main/explore/laya_issue.jsonl --out-md "$T/main_results.md" --out-json "$T/main_results.json" </dev/null >/dev/null
+cmp "$T/main_results.md" docs/main_results.md
+cmp "$T/main_results.json" docs/main_results.json
+PYTHONPATH=src python3 benchmarks/supplementary.py --results "$T/main_results.json" \
+  --out-md "$T/supplementary.md" --out-json "$T/supplementary.json" </dev/null >/dev/null
+cmp "$T/supplementary.md" docs/supplementary_results.md
+cmp "$T/supplementary.json" docs/supplementary_results.json
+echo "Main and supplementary results reproduced from the published inputs."
+)
+```

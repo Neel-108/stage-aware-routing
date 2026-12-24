@@ -27,6 +27,7 @@ Scientific Advisor: Mohammad Nour Al Awad, PhD
 16. [Citation](#citation)
 17. [Acknowledgements](#acknowledgements)
 18. [Contact](#contact)
+19. [License](#license)
 
 ## Problem
 
@@ -145,12 +146,12 @@ The full pipeline was run live on two tasks. Both runs are separate from the eva
 - The exporter and the harness load the latest dataset revision. At scoring time it matched the pinned revision 78f471bf. At export time only task IDs were checked and no task contents were checked separately.
 
 ## Data availability
-Committed in this repository: The task lists, the per-task policy results ([main_results.json](docs/main_results.json)), the supplementary results, the routing analysis outputs and all figures. All figures and both routing analysis files were reproduced byte for byte with the commands in [Reproduce](docs/reproduce.md), section 6k. Reproducing the routing analysis requires the original Laya decision files.
+Committed in this repository: The task lists, the per-task policy results ([main_results.json](docs/main_results.json)), the supplementary results, the routing analysis outputs and all figures. All figures and both routing analysis files were reproduced byte for byte with the commands in [Reproduce](docs/reproduce.md), section 6k. 
 
-Publication pending permission: The repair run summaries, the SWE-bench scoring reports, the exploration reports and both Laya decision files. These are needed to rerun the policy comparison and the routing analysis from their original inputs.
+Experimental inputs, published with permission: the repair run summaries and the SWE-bench scoring reports (runs/main/), the exploration reports and both Laya decision files (data/main/explore/). Their SHA-256 hashes are in [data_sha256.txt](docs/data_sha256.txt). The policy comparison and the supplementary analyses were reproduced byte for byte from these files ([Reproduce](docs/reproduce.md), section 6l)
 
 ## Future work
-As agreed with the scientific advisor, the next stage will study structured exploration reports, execution signals and dynamic model routing during execution instead of a single decision per task. 
+The next stage will study structured exploration reports, execution signals and dynamic model routing during execution instead of a single decision per task and prepare a scientific publication.
 
 ## Quickstart
 Setup used for all runs: Windows 11, WSL2 (Ubuntu 26.04.1), Docker Desktop with WSL integration, Python 3.11.18 (uv).
@@ -212,3 +213,6 @@ This project builds on [Loc2Repair](https://github.com/mohammad-nour-alawad/Loc2
 
 ## Contact
 GitHub: [Neel-108](https://github.com/Neel-108)
+
+## Licence
+The code is released under the [MIT License](LICENSE).
