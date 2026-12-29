@@ -8,6 +8,8 @@ Supervisor: Sergey V. Ivanov, PhD, Associate Professor
 
 Scientific Advisor: Mohammad Nour Al Awad, PhD
 
+[Technical report](docs/report/Stage-Aware_Routing_Technical_Report.pdf) · [Presentation](docs/presentation/Stage-Aware_Routing_Presentation.pdf)
+
 ## Contents
 1. [Problem](#problem)
 2. [Existing solutions](#existing-solutions)
@@ -195,14 +197,21 @@ Minimal pipeline run on one task (Docker sandbox required):
 Full steps, including dataset export, sandbox checks and scoring: [Reproduce](docs/reproduce.md).
 
 ## Repository layout
-    src/stage_routing/  Laya client, routing policies, comparison, supplementary analyses, one-task pipeline
-    benchmarks/         scripts that build the comparison and supplementary tables, the routing analyses and the figures
-    configs/            exploration prompt (explore.yaml)
-    scripts/            task selection, export checks, run watchdog, exploration tools, Laya decisions, patch cleaning
-    docs/               decisions, run log, reproduce guide, architecture, literature review (literature/), task lists, results, image IDs
-    docs/figures/       result figures
-    tests/              unit tests (synthetic data, no network)
-    requirements.txt, requirements-lock.txt, .env.example, pytest.ini
+```text
+stage-aware-routing/
+├── src/stage_routing/       # Laya client, routing policies, comparison, live pipeline
+├── benchmarks/              # Builds the result tables, analyses and figures
+├── configs/                 # Exploration prompt
+├── scripts/                 # Task selection, watchdog, exploration and Laya tools, patch cleaning
+├── tests/                   # Unit tests (synthetic data, run offline)
+├── docs/                    # Architecture, decisions, reproduce guide, run log, results
+│   ├── figures/             # Result figures
+│   ├── literature/          # Initial proposal and literature review
+│   ├── report/              # Technical report
+│   └── presentation/        # Presentation
+├── data/main/explore/       # Published exploration reports and Laya decisions
+└── runs/main/               # Published repair runs and SWE-bench scoring reports
+```
 
 ## Citation
 Swapnil Panchal. Stage-Aware Model Routing for Coding Agents. Master's research project (NIR), ITMO University, 2026. https://github.com/Neel-108/stage-aware-routing
